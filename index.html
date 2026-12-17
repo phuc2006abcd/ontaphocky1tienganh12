@@ -1,0 +1,3185 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ôn Tập Tiếng Anh 12 HK1 — Global Success (Units 1–5)</title>
+  <!-- Google Fonts: Lora (editorial serif) & Be Vietnam Pro (crisp Vietnamese sans-serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Lora:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: '#FAF7F2',
+            card: '#FFFFFF',
+            borderWarm: '#E6E0D5',
+            ink: '#2C2925',
+            inkMuted: '#6E675F',
+            sage: '#3B6053',
+            sageDark: '#2D4B40',
+            sageLight: '#EEF4F1',
+            terracotta: '#C46D52',
+            terracottaLight: '#FBF1EE',
+            correct: '#2F7A57',
+            correctBg: '#EEF7F2',
+            wrong: '#B5493A',
+            wrongBg: '#FCEFEB',
+          },
+          fontFamily: {
+            serif: ['Lora', 'Georgia', 'serif'],
+            sans: ['"Be Vietnam Pro"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            soft: '0 2px 10px rgba(44, 41, 37, 0.04)',
+            card: '0 4px 16px rgba(44, 41, 37, 0.05)',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    :root {
+      --base-font-size: 16px;
+    }
+    html {
+      font-size: var(--base-font-size);
+      scroll-behavior: smooth;
+    }
+    body {
+      background-color: #FAF7F2;
+      color: #2C2925;
+      font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    h1, h2, h3, .font-editorial {
+      font-family: 'Lora', Georgia, serif;
+    }
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar {
+      width: 7px;
+      height: 7px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FAF7F2;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #D8D0C3;
+      border-radius: 999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #BEB4A4;
+    }
+    /* Underline styling for Pronunciation diphthongs */
+    .phonetic-text u {
+      text-decoration: underline;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 3px;
+      text-decoration-color: #C46D52;
+      font-weight: 700;
+      color: #2C2925;
+    }
+    /* Notebook subtle lined header accent */
+    .notebook-accent {
+      background-image: radial-gradient(#E6E0D5 1px, transparent 1px);
+      background-size: 18px 18px;
+    }
+    /* Print A4 Stylesheet */
+    @media print {
+      body {
+        background: #FFFFFF !important;
+        color: #000000 !important;
+        font-size: 12pt !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      #print-area {
+        display: block !important;
+      }
+      .print-page-break {
+        page-break-before: always;
+      }
+      .print-avoid-break {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- ==================== TOP NAVIGATION BAR ==================== -->
+  <header class="no-print sticky top-0 z-40 bg-paper/95 backdrop-blur border-b border-borderWarm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 gap-3">
+        <!-- Brand -->
+        <button onclick="navigate('dashboard')" class="flex items-center gap-3 text-left group">
+          <div class="w-10 h-10 rounded-xl bg-sage text-white flex items-center justify-center shadow-soft group-hover:bg-sageDark transition-colors shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+            </svg>
+          </div>
+          <div class="leading-tight">
+            <div class="font-editorial font-bold text-base sm:text-lg text-ink">Tiếng Anh 12 — HK1</div>
+            <div class="text-xs text-inkMuted hidden sm:block">Global Success (Units 1–5) · Hệ thống ôn tập chuẩn ma trận</div>
+          </div>
+        </button>
+
+        <!-- Primary Navigation (Desktop) -->
+        <nav class="hidden md:flex items-center gap-1 bg-white/80 p-1 rounded-xl border border-borderWarm">
+          <button onclick="navigate('dashboard')" data-nav="dashboard" class="nav-btn px-3.5 py-1.5 rounded-lg text-sm font-medium transition-colors">Tổng quan</button>
+          <button onclick="navigate('practice', 'p1')" data-nav="practice" class="nav-btn px-3.5 py-1.5 rounded-lg text-sm font-medium transition-colors">Luyện theo phần</button>
+          <button onclick="navigate('mock')" data-nav="mock" class="nav-btn px-3.5 py-1.5 rounded-lg text-sm font-medium transition-colors">Thi thử 40 câu</button>
+          <button onclick="navigate('handbook')" data-nav="handbook" class="nav-btn px-3.5 py-1.5 rounded-lg text-sm font-medium transition-colors">Sổ tay ôn nhanh</button>
+        </nav>
+
+        <!-- Right Controls: Font Size & Teacher Tools -->
+        <div class="flex items-center gap-2">
+          <!-- Font Size Adjuster -->
+          <div class="flex items-center bg-white border border-borderWarm rounded-xl p-0.5 shadow-soft" title="Điều chỉnh cỡ chữ hiển thị">
+            <button onclick="setFontSize('sm')" id="fs-sm" class="px-2 py-1 text-xs font-semibold rounded-lg transition-colors text-inkMuted hover:text-ink">A-</button>
+            <button onclick="setFontSize('md')" id="fs-md" class="px-2 py-1 text-xs font-semibold rounded-lg transition-colors bg-sage text-white">A</button>
+            <button onclick="setFontSize('lg')" id="fs-lg" class="px-2 py-1 text-xs font-semibold rounded-lg transition-colors text-inkMuted hover:text-ink">A+</button>
+          </div>
+
+          <!-- Teacher Tools Button -->
+          <button onclick="openTeacherModal()" class="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white border border-borderWarm text-sm font-medium text-ink hover:border-sage hover:text-sage transition-colors shadow-soft">
+            <svg class="w-4 h-4 text-sage" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+            </svg>
+            <span class="hidden sm:inline">Góc Giáo viên</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation -->
+      <div class="flex md:hidden items-center justify-between gap-1 pb-2.5 overflow-x-auto">
+        <button onclick="navigate('dashboard')" data-nav="dashboard" class="nav-btn flex-1 whitespace-nowrap px-3 py-1.5 rounded-lg text-xs font-medium text-center">Tổng quan</button>
+        <button onclick="navigate('practice', 'p1')" data-nav="practice" class="nav-btn flex-1 whitespace-nowrap px-3 py-1.5 rounded-lg text-xs font-medium text-center">Luyện tập</button>
+        <button onclick="navigate('mock')" data-nav="mock" class="nav-btn flex-1 whitespace-nowrap px-3 py-1.5 rounded-lg text-xs font-medium text-center">Thi thử 40 câu</button>
+        <button onclick="navigate('handbook')" data-nav="handbook" class="nav-btn flex-1 whitespace-nowrap px-3 py-1.5 rounded-lg text-xs font-medium text-center">Sổ tay</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN CONTENT CONTAINER ==================== -->
+  <main id="app-main" class="no-print flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+    <!-- Rendered dynamically by JS -->
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="no-print border-t border-borderWarm bg-white/60 py-5 mt-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-inkMuted">
+      <p>Hệ thống ôn tập Tiếng Anh 12 Học kỳ 1 (Global Success) — Biên soạn theo đúng ma trận 40 câu (16 NB · 12 TH · 12 VD).</p>
+      <p>Phím tắt luyện tập: <kbd class="px-1.5 py-0.5 bg-paper border border-borderWarm rounded">A</kbd> <kbd class="px-1.5 py-0.5 bg-paper border border-borderWarm rounded">B</kbd> <kbd class="px-1.5 py-0.5 bg-paper border border-borderWarm rounded">C</kbd> <kbd class="px-1.5 py-0.5 bg-paper border border-borderWarm rounded">D</kbd> chọn đáp án · <kbd class="px-1.5 py-0.5 bg-paper border border-borderWarm rounded">←</kbd> <kbd class="px-1.5 py-0.5 bg-paper border border-borderWarm rounded">→</kbd> chuyển câu</p>
+    </div>
+  </footer>
+
+  <!-- ==================== PRINT A4 CONTAINER (HIDDEN ON SCREEN) ==================== -->
+  <div id="print-area" class="hidden p-8 max-w-4xl mx-auto"></div>
+
+  <!-- ==================== TEACHER TOOLS MODAL ==================== -->
+  <div id="teacher-modal" class="no-print fixed inset-0 z-50 hidden items-center justify-center bg-ink/40 backdrop-blur-xs p-4">
+    <div class="bg-white border border-borderWarm rounded-2xl max-w-xl w-full p-6 shadow-xl max-h-[90vh] overflow-y-auto">
+      <div class="flex items-center justify-between pb-4 border-b border-borderWarm">
+        <div>
+          <h3 class="font-editorial text-xl font-bold text-ink">Góc Giáo viên & Quản lý Ngân hàng</h3>
+          <p class="text-xs text-inkMuted mt-0.5">In đề thi A4, sao lưu hoặc chia sẻ bộ ngân hàng câu hỏi</p>
+        </div>
+        <button onclick="closeTeacherModal()" class="p-2 rounded-xl hover:bg-paper text-inkMuted hover:text-ink">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <div class="space-y-5 mt-5">
+        <!-- Print A4 Section -->
+        <div class="p-4 rounded-xl bg-paper border border-borderWarm">
+          <h4 class="font-semibold text-sm text-ink flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-sage"></span>
+            In đề / Xuất bản in khổ A4
+          </h4>
+          <p class="text-xs text-inkMuted mt-1 mb-3">Chọn nội dung muốn in. Bản in được căn lề sạch sẽ, có sẵn dòng Họ tên & Lớp cho học sinh.</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mb-3">
+            <select id="print-source" class="w-full px-3 py-2 text-sm bg-white border border-borderWarm rounded-xl focus:outline-none focus:border-sage">
+              <option value="mock">Đề thi thử chuẩn Ma trận (40 câu)</option>
+              <option value="p1">Phần 1: Từ vựng – Ngữ pháp (U1–5)</option>
+              <option value="p2">Phần 2: Ngữ âm (U1–3)</option>
+              <option value="p3">Phần 3: Giao tiếp (U1–3)</option>
+              <option value="p4">Phần 4: Đọc hiểu (U1–3)</option>
+              <option value="p5">Phần 5: Viết (U1–3)</option>
+              <option value="p6">Phần 6: Ngữ âm (U4–5)</option>
+              <option value="p7">Phần 7: Giao tiếp (U4–5)</option>
+              <option value="p8">Phần 8: Đọc hiểu (U4–5)</option>
+              <option value="p9">Phần 9: Viết (U4–5)</option>
+            </select>
+            <label class="flex items-center gap-2 px-3 py-2 bg-white border border-borderWarm rounded-xl text-sm cursor-pointer">
+              <input type="checkbox" id="print-with-answers" class="accent-sage w-4 h-4 rounded" />
+              <span>Kèm đáp án & giải thích</span>
+            </label>
+          </div>
+          <button onclick="executePrint()" class="w-full py-2.5 px-4 rounded-xl bg-sage hover:bg-sageDark text-white text-sm font-medium transition-colors">
+            Mở cửa sổ In A4 (Print / Lưu PDF)
+          </button>
+        </div>
+
+        <!-- Export / Import JSON -->
+        <div class="p-4 rounded-xl bg-paper border border-borderWarm">
+          <h4 class="font-semibold text-sm text-ink flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-terracotta"></span>
+            Sao lưu & Khôi phục Ngân hàng câu hỏi (JSON)
+          </h4>
+          <p class="text-xs text-inkMuted mt-1 mb-3">Sau khi dùng Trợ giảng AI soạn đủ 900 câu (100 câu/phần), thầy/cô có thể xuất file JSON để lưu trữ hoặc gửi cho đồng nghiệp, học sinh.</p>
+          <div class="flex flex-wrap gap-2.5">
+            <button onclick="exportBankJSON()" class="flex-1 py-2 px-3 rounded-xl bg-white border border-borderWarm hover:border-sage text-sm font-medium text-ink transition-colors">
+              Xuất file JSON
+            </button>
+            <label class="flex-1 py-2 px-3 rounded-xl bg-white border border-borderWarm hover:border-sage text-sm font-medium text-ink text-center cursor-pointer transition-colors">
+              Nhập file JSON
+              <input type="file" accept=".json" onchange="importBankJSON(event)" class="hidden" />
+            </label>
+          </div>
+        </div>
+
+        <!-- Reset Progress -->
+        <div class="flex items-center justify-between pt-2 border-t border-borderWarm">
+          <span class="text-xs text-inkMuted">Xóa lịch sử làm bài (giữ nguyên ngân hàng câu hỏi)</span>
+          <button onclick="requestResetProgress()" class="px-3 py-1.5 rounded-lg text-xs font-medium text-wrong bg-wrongBg hover:bg-wrong hover:text-white transition-colors">
+            Đặt lại tiến độ
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== CUSTOM CONFIRM MODAL (NO NATIVE CONFIRM) ==================== -->
+  <div id="confirm-modal" class="no-print fixed inset-0 z-50 hidden items-center justify-center bg-ink/40 backdrop-blur-xs p-4">
+    <div class="bg-white border border-borderWarm rounded-2xl max-w-sm w-full p-5 shadow-xl">
+      <h4 id="confirm-title" class="font-editorial text-lg font-bold text-ink">Xác nhận</h4>
+      <p id="confirm-msg" class="text-sm text-inkMuted mt-2 leading-relaxed"></p>
+      <div class="flex justify-end gap-2 mt-5">
+        <button onclick="closeConfirmModal()" class="px-4 py-2 rounded-xl text-sm font-medium text-inkMuted hover:bg-paper">Hủy</button>
+        <button id="confirm-ok-btn" class="px-4 py-2 rounded-xl text-sm font-medium bg-sage text-white hover:bg-sageDark">Đồng ý</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== TOAST NOTIFICATION ==================== -->
+  <div id="toast-container" class="no-print fixed bottom-5 right-5 z-50 flex flex-col gap-2 max-w-sm"></div>
+
+  <!-- ==================== APPLICATION SCRIPT ==================== -->
+  <script>
+    // =========================================================================
+    // 1. METADATA: 9 SECTIONS MATCHING THE EXACT SEMESTER 1 EXAM MATRIX
+    // =========================================================================
+    const SECTIONS = [
+      {
+        id: 'p1',
+        order: 1,
+        name: 'Từ vựng – Ngữ pháp theo chủ điểm',
+        shortName: 'Từ vựng & Ngữ pháp (U1–5)',
+        units: 'Units 1–5',
+        examCount: 16,
+        examPercent: '40%',
+        matrixBreakdown: { NB: 6, TH: 5, VD: 5 },
+        unitQuota: { 1: 4, 2: 3, 3: 3, 4: 3, 5: 3 },
+        type: 'standard',
+        hasUnits: true,
+        desc: 'Unit 1: Life stories we admire · Unit 2: A multicultural world · Unit 3: Green living · Unit 4: Urbanisation · Unit 5: The world of work.',
+        teacherTip: 'Với câu ngữ pháp, hãy gạch chân dấu hiệu thời gian (when/while, since/for, the more...) trước khi nhìn 4 đáp án để tránh bị nhiễu.'
+      },
+      {
+        id: 'p2',
+        order: 2,
+        name: 'Ngữ âm (Units 1–3)',
+        shortName: 'Ngữ âm: Nguyên âm đôi',
+        units: 'Units 1–3',
+        examCount: 2,
+        examPercent: '5%',
+        matrixBreakdown: { NB: 1, TH: 1, VD: 0 },
+        type: 'standard',
+        desc: 'Diphthongs: /eɪ/ – /əʊ/; /ɔɪ/, /aɪ/, /aʊ/; /ɪə/, /eə/, /ʊə/. Chọn từ có phần gạch chân phát âm khác.',
+        teacherTip: 'Đọc thầm từng từ theo nhóm nguyên âm đôi quen thuộc. Chú ý các từ dễ nhầm như "hear /ɪə/" và "bear /eə/", hay "know /əʊ/" và "now /aʊ/".'
+      },
+      {
+        id: 'p3',
+        order: 3,
+        name: 'Giao tiếp – Everyday English (Units 1–3)',
+        shortName: 'Giao tiếp (U1–3)',
+        units: 'Units 1–3',
+        examCount: 2,
+        examPercent: '5%',
+        matrixBreakdown: { NB: 1, TH: 1, VD: 0 },
+        type: 'standard',
+        desc: 'Expressing pleasure/happiness & responding; Making introductions & responding; Making predictions.',
+        teacherTip: 'Chú ý sắc thái lịch sự và ngữ cảnh (trang trọng hay thân mật). Câu đáp lại lời giới thiệu thường là "Pleased to meet you" hoặc "It\'s nice to meet you".'
+      },
+      {
+        id: 'p4',
+        order: 4,
+        name: 'Đọc hiểu – Reading (Units 1–3)',
+        shortName: 'Đọc hiểu (U1–3)',
+        units: 'Units 1–3',
+        examCount: 5,
+        examPercent: '12,5%',
+        matrixBreakdown: { NB: 2, TH: 0, VD: 3 },
+        type: 'reading',
+        desc: 'Các bài đọc theo chủ đề Life stories we admire, A multicultural world, Green living (5 câu hỏi/bài).',
+        teacherTip: 'Đọc lướt câu hỏi trước để nắm từ khóa, sau đó đối chiếu từng đoạn văn. Câu hỏi ý chính (main idea) nên làm cuối cùng sau khi đã hiểu chi tiết.'
+      },
+      {
+        id: 'p5',
+        order: 5,
+        name: 'Viết – Writing (Units 1–3)',
+        shortName: 'Viết: Biến đổi & Sắp xếp (U1–3)',
+        units: 'Units 1–3',
+        examCount: 3,
+        examPercent: '7,5%',
+        matrixBreakdown: { NB: 1, TH: 1, VD: 1 },
+        type: 'standard',
+        desc: 'Sentence transformation, word and sentence order (sắp xếp hội thoại/đoạn văn theo định dạng mới, viết lại câu).',
+        teacherTip: 'Với bài sắp xếp đoạn văn/hội thoại, hãy tìm câu mở đầu (chủ đề chung hoặc lời chào) và các từ nối (First, However, Therefore, In conclusion).'
+      },
+      {
+        id: 'p6',
+        order: 6,
+        name: 'Ngữ âm (Units 4–5)',
+        shortName: 'Ngữ âm: Trọng âm câu (U4–5)',
+        units: 'Units 4–5',
+        examCount: 2,
+        examPercent: '5%',
+        matrixBreakdown: { NB: 1, TH: 1, VD: 0 },
+        type: 'standard',
+        desc: 'Unstressed words in connected speech; stressing auxiliary and modal verbs (trợ động từ & động từ khuyết thiếu).',
+        teacherTip: 'Trong lời nói tự nhiên, từ chức năng (mạo từ, giới từ, đại từ) thường không nhấn trọng âm. Trợ động từ được nhấn mạnh khi ở dạng phủ định, cuối câu trả lời ngắn, hoặc để nhấn mạnh ý đối lập.'
+      },
+      {
+        id: 'p7',
+        order: 7,
+        name: 'Giao tiếp – Everyday English (Units 4–5)',
+        shortName: 'Giao tiếp (U4–5)',
+        units: 'Units 4–5',
+        examCount: 2,
+        examPercent: '5%',
+        matrixBreakdown: { NB: 1, TH: 1, VD: 0 },
+        type: 'standard',
+        desc: 'Making complaints & responding (phàn nàn & đáp lại); Expressing anxiety & responding (bày tỏ lo lắng & trấn an).',
+        teacherTip: 'Khi ai đó bày tỏ lo lắng (Expressing anxiety), câu đáp lại mang tính trấn an như "Don\'t worry, everything will be fine" hoặc "You\'ve prepared well".'
+      },
+      {
+        id: 'p8',
+        order: 8,
+        name: 'Đọc hiểu – Reading (Units 4–5)',
+        shortName: 'Đọc hiểu (U4–5)',
+        units: 'Units 4–5',
+        examCount: 5,
+        examPercent: '12,5%',
+        matrixBreakdown: { NB: 2, TH: 1, VD: 2 },
+        type: 'reading',
+        desc: 'Các bài đọc theo chủ đề Urbanisation và The world of work (5 câu hỏi/bài).',
+        teacherTip: 'Chú ý các từ đồng nghĩa/trái nghĩa trong ngữ cảnh (closest/opposite in meaning) và đại từ quy chiếu (it, they, this) trỏ về danh từ đứng ngay trước đó.'
+      },
+      {
+        id: 'p9',
+        order: 9,
+        name: 'Viết – Writing (Units 4–5)',
+        shortName: 'Viết: Biến đổi & Sắp xếp (U4–5)',
+        units: 'Units 4–5',
+        examCount: 3,
+        examPercent: '7,5%',
+        matrixBreakdown: { NB: 1, TH: 1, VD: 1 },
+        type: 'standard',
+        desc: 'Sentence transformation (so sánh kép, hiện tại hoàn thành, câu ghép/phức) & sắp xếp thư xin việc/đoạn văn.',
+        teacherTip: 'Nhớ công thức so sánh kép: "The + so sánh hơn + S + V, the + so sánh hơn + S + V". Với thư xin việc, thứ tự chuẩn là: Lý do viết thư → Kinh nghiệm/Kỹ năng → Mong muốn phỏng vấn → Lời chào kết.'
+      }
+    ];
+
+    const UNIT_NAMES = {
+      1: 'Unit 1: Life stories we admire',
+      2: 'Unit 2: A multicultural world',
+      3: 'Unit 3: Green living',
+      4: 'Unit 4: Urbanisation',
+      5: 'Unit 5: The world of work'
+    };
+
+    const TARGET_PER_SECTION = 100;
+
+    // =========================================================================
+    // 2. PRE-AUTHORED HIGH-QUALITY QUESTION BANK (117 REAL GLOBAL SUCCESS ITEMS)
+    // =========================================================================
+    const INITIAL_BANK = {
+      // -------------------- PART 1: VOCABULARY & GRAMMAR (25 QUESTIONS, 5 PER UNIT) --------------------
+      p1: [
+        // Unit 1 (5)
+        {
+          id: 'p1_01', unit: 1, level: 'NB',
+          question: 'While General Vo Nguyen Giap _______ the Viet Minh forces, he demonstrated extraordinary strategic brilliance.',
+          options: ['was leading', 'leads', 'has led', 'is leading'],
+          answer: 0,
+          explanation: 'Dùng thì Quá khứ tiếp diễn (was leading) để diễn tả một hành động đang diễn ra liên tục trong quá khứ thì có hành động khác xảy ra (demonstrated).',
+          teacherNote: 'Gặp "While + S + was/were V-ing", hãy kiểm tra xem vế còn lại ở quá khứ đơn hay quá khứ tiếp diễn nhé.'
+        },
+        {
+          id: 'p1_02', unit: 1, level: 'NB',
+          question: 'Dang Thuy Tram was a brave young doctor who _______ her life to treating wounded soldiers during the war.',
+          options: ['devoted', 'adopted', 'admired', 'attended'],
+          answer: 0,
+          explanation: 'Cụm từ "devote one\'s life to + V-ing/N" nghĩa là cống hiến cuộc đời cho việc gì đó.',
+          teacherNote: 'Nhớ giới từ "to" sau "devote" là giới từ nên động từ theo sau luôn ở dạng V-ing (treating).'
+        },
+        {
+          id: 'p1_03', unit: 1, level: 'TH',
+          question: 'Steve Jobs _______ out of Reed College after only six months, yet he continued to audit classes that interested him.',
+          options: ['dropped', 'gave', 'passed', 'broke'],
+          answer: 0,
+          explanation: 'Cụm động từ "drop out of (school/college)" mang nghĩa bỏ học giữa chừng.',
+          teacherNote: 'Phân biệt nhanh: drop out of (bỏ học), pass away (qua đời), carry out (tiến hành).'
+        },
+        {
+          id: 'p1_04', unit: 1, level: 'TH',
+          question: 'When the famous author _______ her childhood memoir, she unexpectedly _______ a box of old family letters.',
+          options: ['was writing / found', 'wrote / was finding', 'was writing / was finding', 'writes / found'],
+          answer: 0,
+          explanation: 'Hành động đang diễn ra (was writing) bị hành động ngắn hơn xen vào (found).',
+          teacherNote: 'Động từ "find" (tìm thấy bất ngờ) thường không chia ở thì tiếp diễn trong ngữ cảnh này.'
+        },
+        {
+          id: 'p1_05', unit: 1, level: 'VD',
+          question: 'Despite coming from a humble background, she achieved remarkable _______ in biomedical research and inspired millions.',
+          options: ['achievements', 'biographies', 'accounts', 'enemies'],
+          answer: 0,
+          explanation: 'Cụm collocation "achieve remarkable achievements" hoặc "make remarkable achievements" (đạt được những thành tựu đáng nể).',
+          teacherNote: 'Chú ý ngữ cảnh tích cực "inspired millions" để loại trừ các phương án không phù hợp nghĩa.'
+        },
+        // Unit 2 (5)
+        {
+          id: 'p1_06', unit: 2, level: 'NB',
+          question: 'In _______ United States, Thanksgiving is celebrated on the fourth Thursday of November.',
+          options: ['the', 'a', 'an', 'Ø (no article)'],
+          answer: 0,
+          explanation: 'Dùng mạo từ "the" trước tên các quốc gia ở dạng số nhiều hoặc có từ "United/Republic/Kingdom" (the United States, the UK, the Philippines).',
+          teacherNote: 'Đừng quên: the US, the UK, the Netherlands luôn có "the", nhưng Vietnam, Japan thì không.'
+        },
+        {
+          id: 'p1_07', unit: 2, level: 'NB',
+          question: 'Cultural _______ enriches a society by bringing together different traditions, languages, and perspectives.',
+          options: ['diversity', 'identity', 'shock', 'popularity'],
+          answer: 0,
+          explanation: '"Cultural diversity" (sự đa dạng văn hóa) phù hợp với ngữ cảnh "bringing together different traditions...".',
+          teacherNote: 'Phân biệt: cultural diversity (đa dạng văn hóa), cultural identity (bản sắc văn hóa), culture shock (sốc văn hóa).'
+        },
+        {
+          id: 'p1_08', unit: 2, level: 'TH',
+          question: 'My sister plays _______ piano beautifully, and she hopes to study music at _______ university in Vienna.',
+          options: ['the / a', 'Ø / an', 'the / an', 'a / the'],
+          answer: 0,
+          explanation: 'Dùng "the" trước tên nhạc cụ (play the piano). "University" bắt đầu bằng âm phụ âm /j/ (/ˌjuːnɪˈvɜːsəti/) nên dùng "a", không dùng "an".',
+          teacherNote: 'Bẫy kinh điển của đề thi: "a university", "a uniform", "an hour", "an honest person". Hãy xét âm đọc, không xét chữ cái!'
+        },
+        {
+          id: 'p1_09', unit: 2, level: 'TH',
+          question: 'Many international students experience _______ when they first move to a country with completely different customs.',
+          options: ['culture shock', 'cultural festival', 'global trend', 'bamboo dancing'],
+          answer: 0,
+          explanation: '"Culture shock" (sốc văn hóa) là cảm giác bối rối, lo lắng khi tiếp xúc với nền văn hóa hoàn toàn mới.',
+          teacherNote: 'Động từ thường đi kèm: experience / suffer from / overcome culture shock.'
+        },
+        {
+          id: 'p1_10', unit: 2, level: 'VD',
+          question: '_______ globalisation has made Korean pop music popular worldwide, yet local artists still strive to preserve _______ traditional heritage.',
+          options: ['Ø / Ø', 'The / a', 'A / the', 'Ø / an'],
+          answer: 0,
+          explanation: 'Danh từ trừu tượng không đếm được dùng theo nghĩa chung chung (globalisation, traditional heritage) không dùng mạo từ (Ø).',
+          teacherNote: 'Khi nói về khái niệm chung chung, ta dùng Zero article (Ø).'
+        },
+        // Unit 3 (5)
+        {
+          id: 'p1_11', unit: 3, level: 'NB',
+          question: 'Many households now separate organic waste from recyclables, _______ helps reduce the amount of rubbish sent to landfills.',
+          options: ['which', 'that', 'what', 'who'],
+          answer: 0,
+          explanation: 'Dùng đại từ quan hệ "which" sau dấu phẩy để thay thế cho cả mệnh đề đứng trước.',
+          teacherNote: 'Tuyệt đối không dùng "that" sau dấu phẩy trong mệnh đề quan hệ không xác định!'
+        },
+        {
+          id: 'p1_12', unit: 3, level: 'NB',
+          question: 'We should all learn to _______ energy by turning off lights and unplugging electronic devices when not in use.',
+          options: ['conserve', 'decompose', 'release', 'pollute'],
+          answer: 0,
+          explanation: '"Conserve energy" (tiết kiệm/bảo tồn năng lượng) là cụm từ trọng tâm của Unit 3: Green living.',
+          teacherNote: 'Lưu ý: decompose (phân hủy), landfill (bãi rác), compost (phân hữu cơ).'
+        },
+        {
+          id: 'p1_13', unit: 3, level: 'TH',
+          question: 'Our school Youth Union is currently working _______ a campaign to eliminate single-use plastics on campus.',
+          options: ['on', 'about', 'for', 'with'],
+          answer: 0,
+          explanation: 'Cụm động từ + giới từ: "work on a project/campaign" (thực hiện, triển khai một dự án/chiến dịch).',
+          teacherNote: 'Unit 3 rất hay ra câu hỏi về Verbs with prepositions: look after, rely on, prepare for, apologise for, care about.'
+        },
+        {
+          id: 'p1_14', unit: 3, level: 'TH',
+          question: 'Fruit peels and vegetable leftovers can be turned into _______ to enrich the soil in your garden.',
+          options: ['compost', 'packaging', 'carbon footprint', 'cardboard'],
+          answer: 0,
+          explanation: '"Compost" (phân trộn hữu cơ) được tạo từ vỏ trái cây và thức ăn thừa thực vật để bón cho đất.',
+          teacherNote: 'Từ khóa gợi ý trong câu: "fruit peels", "vegetable leftovers", "enrich the soil".'
+        },
+        {
+          id: 'p1_15', unit: 3, level: 'VD',
+          question: 'The students waited patiently _______ the eco-friendly buses, _______ arrived ten minutes earlier than scheduled.',
+          options: ['for / which', 'on / that', 'for / that', 'at / which'],
+          answer: 0,
+          explanation: 'Ta có "wait for sb/sth" (chờ đợi ai/cái gì) và mệnh đề quan hệ không xác định sau dấu phẩy dùng "which".',
+          teacherNote: 'Kiểm tra cả 2 vế: vế 1 kiểm tra giới từ đi với động từ, vế 2 kiểm tra mệnh đề quan hệ.'
+        },
+        // Unit 4 (5)
+        {
+          id: 'p1_16', unit: 4, level: 'NB',
+          question: 'Rapid _______ has transformed many quiet rural villages into bustling industrial towns over the past decade.',
+          options: ['urbanisation', 'architecture', 'unemployment', 'affordability'],
+          answer: 0,
+          explanation: '"Urbanisation" (quá trình đô thị hóa) làm biến đổi các làng quê thành thị trấn công nghiệp sầm uất.',
+          teacherNote: 'Chú ý chính tả Anh-Anh (urbanisation) và Anh-Mỹ (urbanization) đều đúng trong bài đọc.'
+        },
+        {
+          id: 'p1_17', unit: 4, level: 'NB',
+          question: 'The city council _______ three new public parks since 2021 to improve air quality for residents.',
+          options: ['has built', 'built', 'is building', 'builds'],
+          answer: 0,
+          explanation: 'Có dấu hiệu "since 2021" (từ năm 2021 đến nay) nên dùng thì Hiện tại hoàn thành (has built).',
+          teacherNote: 'Unit 4 ôn tập Hiện tại hoàn thành với các cấu trúc: It is the first time..., since/for, recently.'
+        },
+        {
+          id: 'p1_18', unit: 4, level: 'TH',
+          question: 'The more people move to big cities, _______ the traffic congestion becomes during rush hours.',
+          options: ['the worse', 'the worst', 'worse', 'the more bad'],
+          answer: 0,
+          explanation: 'Cấu trúc so sánh kép (Double comparatives): "The + so sánh hơn + S + V, the + so sánh hơn + S + V". So sánh hơn của "bad" là "worse".',
+          teacherNote: 'Nhớ các tính từ bất quy tắc: good → better, bad → worse, far → farther/further.'
+        },
+        {
+          id: 'p1_19', unit: 4, level: 'TH',
+          question: 'Housing prices in the city centre are getting _______, making it difficult for young couples to buy a flat.',
+          options: ['higher and higher', 'more and more high', 'the higher', 'highest and highest'],
+          answer: 0,
+          explanation: 'So sánh lũy tiến với tính từ ngắn (high): "adj-er and adj-er" → "higher and higher" (ngày càng cao).',
+          teacherNote: 'Tính từ ngắn: taller and taller; tính từ dài: more and more expensive.'
+        },
+        {
+          id: 'p1_20', unit: 4, level: 'VD',
+          question: 'This is the first time local residents _______ such a modern high-rise metro system in their neighbourhood.',
+          options: ['have experienced', 'experienced', 'are experiencing', 'had experienced'],
+          answer: 0,
+          explanation: 'Cấu trúc "This/It is the first/second time + S + have/has + V3/ed" diễn tả trải nghiệm lần đầu tính đến hiện tại.',
+          teacherNote: 'Nếu đầu câu là "It WAS the first time..." (quá khứ), ta mới dùng quá khứ hoàn thành (had experienced).'
+        },
+        // Unit 5 (5)
+        {
+          id: 'p1_21', unit: 5, level: 'NB',
+          question: 'A good teaching assistant needs to be patient, organised, and willing to work _______ hours when required.',
+          options: ['flexible', 'casual', 'challenging', 'unpaid'],
+          answer: 0,
+          explanation: 'Collocation "flexible hours" (giờ làm việc linh hoạt) là cụm từ quan trọng trong Unit 5: The world of work.',
+          teacherNote: 'Phân biệt: flexible hours (giờ linh hoạt), nine-to-five job (việc hành chính), shift work (làm theo ca).'
+        },
+        {
+          id: 'p1_22', unit: 5, level: 'NB',
+          question: 'She applied for the marketing vacancy _______ she had gained two years of relevant internship experience.',
+          options: ['because', 'although', 'however', 'so'],
+          answer: 0,
+          explanation: 'Hai vế chỉ quan hệ nguyên nhân – kết quả: cô ấy nộp đơn VÌ đã có 2 năm kinh nghiệm thực tập liên quan.',
+          teacherNote: 'Unit 5 tập trung vào Simple, Compound, and Complex sentences (liên từ đẳng lập và phụ thuộc).'
+        },
+        {
+          id: 'p1_23', unit: 5, level: 'TH',
+          question: 'The job offers a very competitive salary; _______, it requires frequent business trips abroad.',
+          options: ['however', 'therefore', 'moreover', 'because'],
+          answer: 0,
+          explanation: 'Hai vế mang nghĩa tương phản (lương cao >< phải đi công tác thường xuyên) và đứng giữa dấu chấm phẩy và dấu phẩy → dùng trạng từ liên kết "however".',
+          teacherNote: 'Mẹo dấu câu: "; however," hoặc ". However," — không dùng "but" sau dấu chấm phẩy kèm dấu phẩy.'
+        },
+        {
+          id: 'p1_24', unit: 5, level: 'TH',
+          question: '_______ the tight deadline, the software engineering team managed to launch the product on time.',
+          options: ['Despite', 'Although', 'Because of', 'Even though'],
+          answer: 0,
+          explanation: 'Sau chỗ trống là cụm danh từ "the tight deadline" và nghĩa tương phản → dùng "Despite" (hoặc In spite of).',
+          teacherNote: 'Despite / In spite of + Noun/V-ing; Although / Even though + S + V.'
+        },
+        {
+          id: 'p1_25', unit: 5, level: 'VD',
+          question: 'Applicants must submit their CV and a cover letter _______ they want to be considered for the graduate trainee programme.',
+          options: ['if', 'unless', 'whereas', 'so that'],
+          answer: 0,
+          explanation: 'Mệnh đề điều kiện: Ứng viên phải nộp CV và thư xin việc NẾU muốn được xem xét cho chương trình thực tập sinh.',
+          teacherNote: 'Kiểm tra kỹ nghĩa giữa "if" (nếu) và "unless" (trừ khi / nếu không).'
+        }
+      ],
+
+      // -------------------- PART 2: PRONUNCIATION UNITS 1–3 (12 QUESTIONS) --------------------
+      p2: [
+        {
+          id: 'p2_01', level: 'NB',
+          question: 'Mark the letter A, B, C, or D to indicate the word whose underlined part differs from the other three in pronunciation.',
+          options: ['<u>a</u>dmire', 'br<u>a</u>ve', 'f<u>a</u>mous', 'cre<u>a</u>te'],
+          answer: 0,
+          explanation: '"admire" có âm /ə/ (âm yếu), trong khi "brave", "famous", "create" đều chứa nguyên âm đôi /eɪ/.',
+          teacherNote: 'Unit 1 học cặp nguyên âm đôi /eɪ/ và /əʊ/. Hãy đọc rõ trọng âm để nhận diện nguyên âm đôi.'
+        },
+        {
+          id: 'p2_02', level: 'NB',
+          question: 'Mark the letter A, B, C, or D to indicate the word whose underlined part differs from the other three in pronunciation.',
+          options: ['kn<u>ow</u>', 'sh<u>ow</u>', 'gr<u>ow</u>', 'n<u>ow</u>'],
+          answer: 3,
+          explanation: '"now" phát âm là /naʊ/ (nguyên âm đôi /aʊ/), còn "know", "show", "grow" đều phát âm là /əʊ/.',
+          teacherNote: 'Cụm chữ "ow" rất hay bẫy giữa /əʊ/ (know, slow, snow) và /aʊ/ (now, cow, town).'
+        },
+        {
+          id: 'p2_03', level: 'NB',
+          question: 'Mark the letter A, B, C, or D to indicate the word whose underlined part differs from the other three in pronunciation.',
+          options: ['enj<u>oy</u>', 'ch<u>oi</u>ce', 'v<u>oi</u>ce', 'ch<u>oi</u>r'],
+          answer: 3,
+          explanation: '"choir" (dàn hợp xướng) phát âm đặc biệt là /ˈkwaɪə(r)/ (âm /aɪə/), còn "enjoy", "choice", "voice" đều là /ɔɪ/.',
+          teacherNote: 'Ghi nhớ từ đặc biệt "choir" /ˈkwaɪə(r)/ — rất hay xuất hiện trong đề thi THPT.'
+        },
+        {
+          id: 'p2_04', level: 'NB',
+          question: 'Mark the letter A, B, C, or D to indicate the word whose underlined part differs from the other three in pronunciation.',
+          options: ['h<u>ear</u>', 'cl<u>ear</u>', 'n<u>ear</u>', 'b<u>ear</u>'],
+          answer: 3,
+          explanation: '"bear" phát âm là /beə(r)/ (nguyên âm đôi /eə/), còn "hear", "clear", "near" đều phát âm là /ɪə/.',
+          teacherNote: 'Nhóm "ear" đọc là /eə/ gồm: bear, pear, wear, swear.'
+        },
+        {
+          id: 'p2_05', level: 'TH',
+          question: 'Mark the letter A, B, C, or D to indicate the word whose underlined part differs from the other three in pronunciation.',
+          options: ['t<u>our</u>', 'p<u>our</u>', 'c<u>our</u>se', 'f<u>our</u>'],
+          answer: 0,
+          explanation: '"tour" phát âm là /tʊə(r)/ (nguyên âm đôi /ʊə/), trong khi "pour", "course", "four" phát âm là /ɔː/.',
+          teacherNote: 'Unit 3 học bộ 3 nguyên âm đôi: /ɪə/, /eə/, /ʊə/.'
+        },
+        {
+          id: 'p2_06', level: 'TH',
+          question: 'Mark the letter A, B, C, or D to indicate the word whose underlined part differs from the other three in pronunciation.',
+          options: ['c<u>u</u>lture', 's<u>u</u>re', 'p<u>u</u>re', 'c<u>u</u>re'],
+          answer: 0,
+          explanation: '"culture" phát âm là /ˈkʌltʃə(r)/ (âm /ʌ/), còn "sure", "pure", "cure" chứa âm /ʊə/.',
+          teacherNote: 'Đọc chậm: sure /ʃʊə/, pure /pjʊə/, cure /kjʊə/.'
+        },
+        {
+          id: 'p2_07', level: 'NB',
+          question: 'Mark the letter A, B, C, or D to indicate the word whose underlined part differs from the other three in pronunciation.',
+          options: ['l<u>i</u>fe', 't<u>i</u>me', 'l<u>i</u>ve (adj)', 'l<u>i</u>ve (v)'],
+          answer: 3,
+          explanation: 'Động từ "live" (sống) phát âm là /lɪv/, còn "life", "time" và tính từ "live" (trực tiếp) đều phát âm là /aɪ/.',
+          teacherNote: 'Chú ý phân biệt động từ "live /lɪv/" và tính từ "live /laɪv/" (như live show).'
+        },
+        {
+          id: 'p2_08', level: 'TH',
+          question: 'Mark the letter A, B, C, or D to indicate the word whose underlined part differs from the other three in pronunciation.',
+          options: ['gr<u>ea</u>t', 'br<u>ea</u>k', 'st<u>ea</u>k', 'cl<u>ea</u>n'],
+          answer: 3,
+          explanation: '"clean" phát âm là /iː/, trong khi "great", "break", "steak" là bộ ba nổi tiếng phát âm là /eɪ/.',
+          teacherNote: 'Mẹo nhớ cực nhanh: 3 từ "ea" đọc là /eɪ/ gồm great, break, steak.'
+        },
+        {
+          id: 'p2_09', level: 'NB',
+          question: 'Mark the letter A, B, C, or D to indicate the word whose underlined part differs from the other three in pronunciation.',
+          options: ['h<u>ou</u>se', 'cl<u>ou</u>d', 's<u>ou</u>nd', 'c<u>ou</u>ntry'],
+          answer: 3,
+          explanation: '"country" phát âm là /ˈkʌntri/ (âm /ʌ/), còn "house", "cloud", "sound" đều là /aʊ/.',
+          teacherNote: 'Tương tự "country", các từ "young", "double", "trouble" cũng đọc "ou" là /ʌ/.'
+        },
+        {
+          id: 'p2_10', level: 'TH',
+          question: 'Mark the letter A, B, C, or D to indicate the word whose underlined part differs from the other three in pronunciation.',
+          options: ['c<u>are</u>', 'sh<u>are</u>', 'aw<u>are</u>', '<u>are</u>'],
+          answer: 3,
+          explanation: '"are" phát âm là /ɑː(r)/, còn "care", "share", "aware" đều có đuôi "-are" đọc là /eə(r)/.',
+          teacherNote: 'Từ "are" là ngoại lệ quen thuộc so với nhóm -are (/eə/).'
+        },
+        {
+          id: 'p2_11', level: 'NB',
+          question: 'Mark the letter A, B, C, or D to indicate the word whose underlined part differs from the other three in pronunciation.',
+          options: ['her<u>o</u>', 'g<u>o</u>', 'ph<u>o</u>to', 'd<u>o</u>'],
+          answer: 3,
+          explanation: '"do" phát âm là /duː/, còn "hero", "go", "photo" đều phát âm là /əʊ/.',
+          teacherNote: 'Kiểm tra âm cuối để tránh nhầm giữa /əʊ/ và /uː/.'
+        },
+        {
+          id: 'p2_12', level: 'TH',
+          question: 'Mark the letter A, B, C, or D to indicate the word whose underlined part differs from the other three in pronunciation.',
+          options: ['id<u>ea</u>', 'r<u>ea</u>l', 'th<u>ea</u>tre', 'w<u>ea</u>ther'],
+          answer: 3,
+          explanation: '"weather" phát âm là /ˈweðə(r)/ (âm /e/), còn "idea", "real", "theatre" chứa nguyên âm đôi /ɪə/.',
+          teacherNote: 'Chú ý "idea" /aɪˈdɪə/ và "theatre" /ˈθɪətə/ đều có âm /ɪə/.'
+        }
+      ],
+
+      // -------------------- PART 3: COMMUNICATION UNITS 1–3 (12 QUESTIONS) --------------------
+      p3: [
+        {
+          id: 'p3_01', level: 'NB',
+          question: 'Minh: "I\'m so excited! I just won first prize in the school English speaking contest!"\nLan: "_______"',
+          options: [
+            'That\'s fantastic! Congratulations!',
+            'I\'m sorry to hear that.',
+            'Never mind, better luck next time.',
+            'It\'s none of my business.'
+          ],
+          answer: 0,
+          explanation: 'Đáp lại niềm vui (Expressing pleasure/happiness) của bạn bằng lời chúc mừng chân thành: "That\'s fantastic! Congratulations!".',
+          teacherNote: 'Unit 1: Expressing pleasure and happiness & responding.'
+        },
+        {
+          id: 'p3_02', level: 'NB',
+          question: 'Nam: "Ms Hoa, I\'d like to introduce you to my cousin, David. He\'s visiting from Australia."\nMs Hoa: "_______"',
+          options: [
+            'Pleased to meet you, David.',
+            'See you later, David.',
+            'I\'m afraid I can\'t.',
+            'You\'re welcome, David.'
+          ],
+          answer: 0,
+          explanation: 'Khi được giới thiệu với người mới trong ngữ cảnh lịch sự (Unit 2: Making introductions), ta đáp "Pleased to meet you" / "It\'s a pleasure to meet you".',
+          teacherNote: 'Đừng nhầm "Pleased to meet you" (lần đầu gặp) với "See you later" (chào tạm biệt).'
+        },
+        {
+          id: 'p3_03', level: 'NB',
+          question: 'Mai: "Do you think more people will use electric vehicles in the next ten years?"\nTuan: "_______ With rising fuel prices, it seems very likely."',
+          options: [
+            'I\'m quite sure they will.',
+            'I couldn\'t agree less.',
+            'Congratulations on your new car!',
+            'Nice to meet you too.'
+          ],
+          answer: 0,
+          explanation: 'Đưa ra dự đoán (Unit 3: Making predictions): "I\'m quite sure they will" khớp hoàn toàn với vế giải thích phía sau ("it seems very likely").',
+          teacherNote: 'Luôn đọc câu giải thích phía sau chỗ trống để biết người nói đồng ý hay phản đối.'
+        },
+        {
+          id: 'p3_04', level: 'TH',
+          question: 'Huy: "Have you heard? Our green club\'s recycling project has been selected for the city award!"\nAn: "_______"',
+          options: [
+            'That\'s wonderful news! I\'m on top of the world!',
+            'What a pity! We worked so hard.',
+            'I don\'t think it will rain today.',
+            'Let me introduce myself.'
+          ],
+          answer: 0,
+          explanation: 'Thành ngữ "on top of the world" (vô cùng hạnh phúc) phù hợp khi nghe tin vui.',
+          teacherNote: 'Các cách bày tỏ niềm vui Unit 1: I\'m on top of the world / I\'m over the moon / That\'s awesome!'
+        },
+        {
+          id: 'p3_05', level: 'TH',
+          question: 'Linh: "May I introduce Dr. Minh, our guest speaker on cultural diversity today?"\nAudience member: "_______"',
+          options: [
+            'It\'s an honour to meet you, Dr. Minh.',
+            'Hey, what\'s up, Minh?',
+            'I\'m not sure about that.',
+            'Thanks for your advice.'
+          ],
+          answer: 0,
+          explanation: 'Trong tình huống trang trọng (giới thiệu diễn giả Dr. Minh), cách đáp lịch sự nhất là "It\'s an honour to meet you".',
+          teacherNote: 'Chú ý mức độ trang trọng: "May I introduce Dr. Minh" → trang trọng, loại ngay "Hey, what\'s up".'
+        },
+        {
+          id: 'p3_06', level: 'TH',
+          question: 'Khoa: "What do you think will happen if we don\'t reduce single-use plastic?"\nVy: "_______"',
+          options: [
+            'I predict that marine life will be severely threatened.',
+            'I\'m thrilled to hear about your trip.',
+            'This is my classmate, Peter.',
+            'You can say that again, I love plastic.'
+          ],
+          answer: 0,
+          explanation: 'Câu hỏi yêu cầu đưa ra dự đoán (What do you think will happen...?) → dùng "I predict that...".',
+          teacherNote: 'Mẫu câu Unit 3: I predict that..., It\'s likely that..., There\'s a good chance that...'
+        },
+        {
+          id: 'p3_07', level: 'NB',
+          question: 'Peter: "Hi, I\'m Peter. I\'m new to this international summer camp."\nHoa: "_______"',
+          options: [
+            'Hi Peter, I\'m Hoa. Nice to meet you!',
+            'Goodbye, Peter. Have a safe trip!',
+            'I\'m sorry I\'m late.',
+            'That\'s a terrible idea.'
+          ],
+          answer: 0,
+          explanation: 'Đáp lại lời tự giới thiệu thân mật của bạn mới.',
+          teacherNote: 'Ngữ cảnh thân mật giữa học sinh: "Hi ..., I\'m ... Nice to meet you!".'
+        },
+        {
+          id: 'p3_08', level: 'TH',
+          question: 'Teacher: "How do you feel about getting a scholarship to study abroad?"\nStudent: "_______"',
+          options: [
+            'I couldn\'t be happier! It\'s a dream come true.',
+            'I\'m afraid I disagree with you.',
+            'Let me introduce you to my parents.',
+            'I doubt it will happen yesterday.'
+          ],
+          answer: 0,
+          explanation: '"I couldn\'t be happier!" nghĩa là "Em không thể vui hơn được nữa!" (cực kỳ hạnh phúc).',
+          teacherNote: 'Chú ý cấu trúc so sánh hơn phủ định mang nghĩa nhất: "couldn\'t be happier" = happiest.'
+        },
+        {
+          id: 'p3_09', level: 'NB',
+          question: 'David: "Do you think our school will become completely paperless next year?"\nMai: "_______ Many teachers still prefer printed handouts."',
+          options: [
+            'I doubt it.',
+            'Definitely yes!',
+            'I\'m so happy for you.',
+            'Pleased to meet you.'
+          ],
+          answer: 0,
+          explanation: 'Vế sau nói nhiều giáo viên vẫn thích tài liệu in → dự đoán khả năng xảy ra thấp: "I doubt it" (Mình nghi ngờ điều đó / Chắc là chưa đâu).',
+          teacherNote: '"I doubt it" là cách nói ngắn gọn, tự nhiên khi dự đoán điều gì khó xảy ra.'
+        },
+        {
+          id: 'p3_10', level: 'TH',
+          question: 'Anna: "Have you met my colleague, Mr. Tan?"\nBen: "_______"',
+          options: [
+            'No, I haven\'t. How do you do, Mr. Tan?',
+            'Yes, I will meet him yesterday.',
+            'I\'m so glad you won!',
+            'It\'s likely to rain.'
+          ],
+          answer: 0,
+          explanation: '"How do you do?" là câu chào trang trọng khi lần đầu được giới thiệu (không phải câu hỏi sức khỏe).',
+          teacherNote: 'Khi ai đó nói "How do you do?", ta có thể đáp lại bằng chính "How do you do?" hoặc "Pleased to meet you".'
+        },
+        {
+          id: 'p3_11', level: 'NB',
+          question: 'Quan: "I finally passed my driving test on the first try!"\nThu: "_______"',
+          options: [
+            'Good for you! You must be so proud.',
+            'What a shame!',
+            'I\'d like to introduce my sister.',
+            'I don\'t think it will work.'
+          ],
+          answer: 0,
+          explanation: '"Good for you!" là lời khen, chúc mừng rất tự nhiên trong tiếng Anh giao tiếp hằng ngày.',
+          teacherNote: 'Cụm "Good for you!" mang nghĩa tích cực: "Thật tuyệt cho bạn!".'
+        },
+        {
+          id: 'p3_12', level: 'TH',
+          question: 'Nga: "Is there any chance that solar panels will become cheaper soon?"\nDuc: "_______ Technology is advancing really fast."',
+          options: [
+            'There\'s a very good chance they will.',
+            'I\'m over the moon about it.',
+            'Sorry, I didn\'t catch your name.',
+            'That\'s a pity.'
+          ],
+          answer: 0,
+          explanation: 'Câu hỏi "Is there any chance...?" được đáp khớp bằng "There\'s a very good chance they will." (Rất có khả năng là có).',
+          teacherNote: 'Chú ý sự liên kết từ khóa "chance" giữa câu hỏi và câu trả lời.'
+        }
+      ],
+
+      // -------------------- PART 4: READING UNITS 1–3 (2 PASSAGES = 10 QUESTIONS) --------------------
+      p4: [
+        {
+          passageId: 'p4_pass_1',
+          title: 'Passage 1: The Inspiring Legacy of Marie Curie (Unit 1)',
+          topic: 'Unit 1: Life stories we admire',
+          passage: `Marie Curie, born Maria Sklodowska in Warsaw in 1867, remains one of the most admired figures in the history of science. Growing up in a family that valued education despite financial hardship, she dreamed of studying at university. Because women were not allowed to attend the University of Warsaw at the time, she worked as a governess for several years to save money before moving to Paris in 1891 to enrol at the Sorbonne.
+
+In Paris, Marie lived in a tiny attic room and often forgot to eat while immersed in her physics and mathematics studies. Her dedication paid off when she graduated at the top of her class. Shortly afterwards, she met Pierre Curie, a brilliant physicist who shared her passion for research. Together, they discovered two new radioactive elements: polonium—named after Marie's homeland, Poland—and radium.
+
+In 1903, Marie became the first woman to win a Nobel Prize, sharing the Physics award with Pierre and Henri Becquerel. Even after Pierre's tragic death in 1906, she persevered, becoming the first female professor at the Sorbonne and winning a second Nobel Prize in Chemistry in 1911. During World War I, she developed mobile X-ray units to help doctors treat wounded soldiers on the battlefield. Although prolonged exposure to radiation eventually took her life in 1934, her courage and devotion to humanity continue to inspire generations worldwide.`,
+          questions: [
+            {
+              id: 'p4_01', level: 'NB',
+              question: 'Why did Marie Curie work as a governess before moving to Paris?',
+              options: [
+                'To save money for her university education abroad.',
+                'To teach physics at the University of Warsaw.',
+                'To support Pierre Curie\'s laboratory research.',
+                'To learn French from a wealthy family in Paris.'
+              ],
+              answer: 0,
+              explanation: 'Đoạn 1 nêu rõ: "she worked as a governess for several years to save money before moving to Paris in 1891 to enrol at the Sorbonne."',
+              teacherNote: 'Câu hỏi thông tin chi tiết (NB): tìm đúng từ khóa "governess" ở đoạn 1.'
+            },
+            {
+              id: 'p4_02', level: 'NB',
+              question: 'Which element was named after Marie Curie\'s native country?',
+              options: ['Polonium', 'Radium', 'Uranium', 'Becquerel'],
+              answer: 0,
+              explanation: 'Đoạn 2: "polonium—named after Marie\'s homeland, Poland".',
+              teacherNote: 'Tìm từ khóa "named after" và "homeland" trong đoạn 2.'
+            },
+            {
+              id: 'p4_03', level: 'VD',
+              question: 'The word "persevered" in paragraph 3 is closest in meaning to _______.',
+              options: ['continued determinedly', 'gave up completely', 'retired quietly', 'complained loudly'],
+              answer: 0,
+              explanation: 'Trong ngữ cảnh dù chồng mất đột ngột năm 1906, bà vẫn trở thành nữ giáo sư đầu tiên và đoạt giải Nobel thứ hai → "persevered" nghĩa là kiên trì tiếp tục (continued determinedly).',
+              teacherNote: 'Đoán nghĩa từ vựng dựa vào hành động tích cực đứng ngay phía sau nó.'
+            },
+            {
+              id: 'p4_04', level: 'VD',
+              question: 'What can be inferred about Marie Curie during World War I?',
+              options: [
+                'She applied her scientific knowledge to directly save human lives.',
+                'She stopped all scientific work to stay safe in Warsaw.',
+                'She refused to work with battlefield doctors.',
+                'She won her third Nobel Prize for inventing X-rays.'
+              ],
+              answer: 0,
+              explanation: 'Đoạn 3: bà phát triển các đơn vị chụp X-quang di động để giúp bác sĩ cứu chữa thương binh ngoài chiến trường → ứng dụng khoa học để cứu người.',
+              teacherNote: 'Câu hỏi suy luận (VD): loại trừ các thông tin sai lệch (third Nobel Prize, stopped work).'
+            },
+            {
+              id: 'p4_05', level: 'VD',
+              question: 'Which of the following best summarises the main idea of the passage?',
+              options: [
+                'Marie Curie\'s extraordinary perseverance, groundbreaking discoveries, and service to humanity.',
+                'The difficulties women faced when applying to universities in Poland.',
+                'How mobile X-ray units changed medical treatment during World War I.',
+                'The partnership between Pierre Curie and Henri Becquerel.'
+              ],
+              answer: 0,
+              explanation: 'Toàn bài khắc họa sự kiên trì vượt khó, những phát minh vĩ đại (2 giải Nobel) và sự cống hiến cho nhân loại của Marie Curie.',
+              teacherNote: 'Đáp án ý chính phải bao quát cả 3 đoạn, không chỉ nói về 1 chi tiết nhỏ.'
+            }
+          ]
+        },
+        {
+          passageId: 'p4_pass_2',
+          title: 'Passage 2: Embracing Zero-Waste Habits in Daily Life (Unit 3)',
+          topic: 'Unit 3: Green living',
+          passage: `As landfills around the world reach their maximum capacity, the zero-waste movement has gained momentum among environmentally conscious citizens. Contrary to popular belief, adopting a zero-waste lifestyle does not mean producing literally zero rubbish overnight. Instead, it is a practical philosophy aimed at sending as little waste as possible to landfills through mindful consumption and smart daily habits.
+
+The movement is often guided by the "5 Rs": Refuse, Reduce, Reuse, Recycle, and Rot. The first step—refusing unnecessary items such as free plastic bags, disposable cutlery, and promotional flyers—prevents waste before it even enters the home. Next, reducing consumption means buying only what we truly need and choosing durable goods over cheap, short-lived alternatives.
+
+Reusing is equally impactful. Carrying a refillable water bottle, shopping with cloth tote bags, and repairing broken electronics significantly lower an individual's carbon footprint. When items can no longer be used, recycling helps turn materials like paper, glass, and aluminium into new products. Finally, "rot" refers to composting organic kitchen scraps, which naturally decompose into nutrient-rich fertiliser rather than releasing harmful methane gas in landfills. Small, consistent choices made by millions of people can collectively create a cleaner, greener planet.`,
+          questions: [
+            {
+              id: 'p4_06', level: 'NB',
+              question: 'According to paragraph 1, what is the main goal of a zero-waste lifestyle?',
+              options: [
+                'Minimising the amount of waste sent to landfills through mindful habits.',
+                'Eliminating every single piece of rubbish within 24 hours.',
+                'Closing all recycling centres in major cities.',
+                'Stopping people from buying any new products.'
+              ],
+              answer: 0,
+              explanation: 'Đoạn 1: "aimed at sending as little waste as possible to landfills through mindful consumption and smart daily habits."',
+              teacherNote: 'Chú ý cụm "Contrary to popular belief" để tránh chọn nhầm phương án B.'
+            },
+            {
+              id: 'p4_07', level: 'NB',
+              question: 'Which of the following is mentioned as an example of "Refusing" in paragraph 2?',
+              options: [
+                'Saying no to disposable cutlery and free plastic bags.',
+                'Repairing broken electronic devices.',
+                'Turning kitchen scraps into fertiliser.',
+                'Buying glass bottles instead of aluminium cans.'
+              ],
+              answer: 0,
+              explanation: 'Đoạn 2: "refusing unnecessary items such as free plastic bags, disposable cutlery, and promotional flyers".',
+              teacherNote: 'Đọc kỹ danh sách ví dụ ngay sau từ "such as".'
+            },
+            {
+              id: 'p4_08', level: 'VD',
+              question: 'The word "durable" in paragraph 2 is opposite in meaning to _______.',
+              options: ['fragile and short-lived', 'long-lasting', 'eco-friendly', 'expensive'],
+              answer: 0,
+              explanation: 'Trong câu có sự đối lập: "choosing durable goods OVER cheap, short-lived alternatives" → "durable" (bền bỉ) trái nghĩa với "fragile and short-lived" (dễ hỏng, ngắn hạn).',
+              teacherNote: 'Đọc kỹ yêu cầu câu hỏi là "opposite in meaning" (TRÁI NGHĨA) nhé!'
+            },
+            {
+              id: 'p4_09', level: 'VD',
+              question: 'What does the word "which" in paragraph 3 refer to?',
+              options: [
+                'Organic kitchen scraps',
+                'Harmful methane gas',
+                'Nutrient-rich fertiliser',
+                'Local landfills'
+              ],
+              answer: 0,
+              explanation: 'Câu gốc: "composting organic kitchen scraps, which naturally decompose into nutrient-rich fertiliser..." → thứ tự phân hủy thành phân bón là "organic kitchen scraps".',
+              teacherNote: 'Thay thử từng phương án vào vị trí của "which" để kiểm tra xem động từ "decompose" có hợp nghĩa không.'
+            },
+            {
+              id: 'p4_10', level: 'VD',
+              question: 'What is the writer\'s tone in the passage?',
+              options: [
+                'Encouraging and informative',
+                'Pessimistic and critical',
+                'Humorous and sarcastic',
+                'Indifferent and doubtful'
+              ],
+              answer: 0,
+              explanation: 'Tác giả giải thích rõ ràng nguyên tắc 5R và kết thúc bằng thông điệp khích lệ: "Small, consistent choices... can collectively create a cleaner, greener planet."',
+              teacherNote: 'Câu cuối bài thường thể hiện rõ nhất thái độ (tone) của tác giả.'
+            }
+          ]
+        }
+      ],
+
+      // -------------------- PART 5: WRITING UNITS 1–3 (12 QUESTIONS) --------------------
+      p5: [
+        {
+          id: 'p5_01', level: 'NB',
+          question: 'Mark the letter A, B, C, or D to indicate the correct arrangement of the sentences to make a meaningful exchange.\na. Lan: I\'m over the moon! I just received a full scholarship to study in Japan.\nb. Minh: That\'s amazing news! Congratulations, Lan!\nc. Minh: Hi Lan, you look so radiant today. What happened?',
+          options: ['c – a – b', 'a – b – c', 'c – b – a', 'b – c – a'],
+          answer: 0,
+          explanation: 'Trình tự hội thoại tự nhiên: Minh hỏi thăm (c) → Lan chia sẻ tin vui nhận học bổng (a) → Minh chúc mừng (b).',
+          teacherNote: 'Định dạng sắp xếp hội thoại chuẩn đề thi mới 2025+: luôn tìm câu mở đầu chào hỏi trước.'
+        },
+        {
+          id: 'p5_02', level: 'TH',
+          question: 'Mark the letter A, B, C, or D to indicate the sentence that is closest in meaning to the following sentence:\n"He was reading a biography of Ho Chi Minh when the lights went out."',
+          options: [
+            'While he was reading a biography of Ho Chi Minh, the lights went out.',
+            'When he read a biography of Ho Chi Minh, the lights were going out.',
+            'He finished reading a biography of Ho Chi Minh before the lights went out.',
+            'The lights went out after he had finished reading a biography.'
+          ],
+          answer: 0,
+          explanation: '"S + was/were V-ing + when + S + V2/ed" đồng nghĩa với "While + S + was/were V-ing, S + V2/ed".',
+          teacherNote: 'Chú ý giữ nguyên hành động đang diễn ra (was reading) và hành động xen vào (went out).'
+        },
+        {
+          id: 'p5_03', level: 'VD',
+          question: 'Mark the letter A, B, C, or D to indicate the sentence that best combines each pair of sentences:\n"Students in our school bring reusable water bottles every day. This helps cut down on plastic waste."',
+          options: [
+            'Students in our school bring reusable water bottles every day, which helps cut down on plastic waste.',
+            'Students in our school bring reusable water bottles every day, that helps cut down on plastic waste.',
+            'Students in our school bring reusable water bottles every day, which help cut down on plastic waste.',
+            'Students in our school bring reusable water bottles every day what helps cut down on plastic waste.'
+          ],
+          answer: 0,
+          explanation: 'Dùng ", which + V (số ít: helps)" để thay cho cả mệnh đề phía trước. Loại B (không dùng that sau dấu phẩy) và C (động từ phải chia số ít "helps").',
+          teacherNote: 'Mệnh đề quan hệ thay cho cả câu luôn chia động từ ở ngôi thứ 3 SỐ ÍT (helps).'
+        },
+        {
+          id: 'p5_04', level: 'NB',
+          question: 'Mark the letter A, B, C, or D to indicate the correct arrangement of the sentences to make a meaningful paragraph about green living.\na. Second, we can save electricity by switching off appliances when leaving a room.\nb. Adopting a green lifestyle is easier than many people think.\nc. First, bringing your own cloth bag when shopping significantly reduces plastic pollution.\nd. In short, these small daily habits can make a big difference to our planet.',
+          options: ['b – c – a – d', 'b – a – c – d', 'c – a – b – d', 'd – b – c – a'],
+          answer: 0,
+          explanation: 'Câu chủ đề (b) → Ý thứ nhất "First" (c) → Ý thứ hai "Second" (a) → Câu kết "In short" (d).',
+          teacherNote: 'Bám vào các từ nối trình tự: First → Second → In short.'
+        },
+        {
+          id: 'p5_05', level: 'TH',
+          question: 'Mark the letter A, B, C, or D to indicate the correct order of words to make a meaningful sentence:\n"cultural / diversity / helps / people / respect / different / traditions / ."',
+          options: [
+            'Cultural diversity helps people respect different traditions.',
+            'Different traditions helps cultural diversity respect people.',
+            'Cultural people helps respect diversity different traditions.',
+            'Diversity cultural helps people different traditions respect.'
+          ],
+          answer: 0,
+          explanation: 'Cấu trúc: Chủ ngữ (Cultural diversity) + Động từ (helps) + Tân ngữ (people) + V nguyên mẫu (respect) + Tân ngữ (different traditions).',
+          teacherNote: 'Nhớ cấu trúc: help + sb + (to) V.'
+        },
+        {
+          id: 'p5_06', level: 'VD',
+          question: 'Mark the letter A, B, C, or D to indicate the correct arrangement of the sentences to make a meaningful letter.\na. I hope you can join our Cultural Exchange Day next Saturday.\nb. Dear Alex,\nc. There will be traditional music performances and delicious dishes from five countries.\nd. Best wishes, Mai.\ne. Thank you for telling me about the autumn festival in your hometown.',
+          options: ['b – e – a – c – d', 'b – a – e – c – d', 'b – c – a – e – d', 'e – b – a – c – d'],
+          answer: 0,
+          explanation: 'Cấu trúc thư chuẩn: Lời chào (b) → Cảm ơn thư trước (e) → Lời mời (a) → Chi tiết sự kiện (c) → Lời chào kết (d).',
+          teacherNote: 'Trong bài sắp xếp thư, luôn định vị ngay câu mở đầu (Dear...) và câu kết (Best wishes/Sincerely...).'
+        },
+        {
+          id: 'p5_07', level: 'NB',
+          question: 'Mark the letter A, B, C, or D to indicate the sentence that is closest in meaning to the following sentence:\n"I haven\'t eaten Korean kimchi before."',
+          options: [
+            'This is the first time I have eaten Korean kimchi.',
+            'I ate Korean kimchi many times before.',
+            'I used to eat Korean kimchi when I was young.',
+            'I have eaten Korean kimchi for a long time.'
+          ],
+          answer: 0,
+          explanation: '"S + haven\'t/hasn\'t + V3/ed + before" = "This is the first time + S + have/has + V3/ed".',
+          teacherNote: 'Đây là cặp biến đổi câu cực kỳ phổ biến trong đề thi HK1.'
+        },
+        {
+          id: 'p5_08', level: 'TH',
+          question: 'Mark the letter A, B, C, or D to indicate the sentence that best combines each pair of sentences:\n"She was walking to school. She met her former English teacher."',
+          options: [
+            'While she was walking to school, she met her former English teacher.',
+            'While she walked to school, she was meeting her former English teacher.',
+            'She was walking to school before she was meeting her former English teacher.',
+            'Because she walked to school, she met her former English teacher.'
+          ],
+          answer: 0,
+          explanation: 'Hành động đang diễn ra (was walking) đi với "While", hành động bất ngờ xen vào (met) chia Quá khứ đơn.',
+          teacherNote: 'Loại phương án B vì "meet" là hành động ngắn, không chia tiếp diễn ở đây.'
+        },
+        {
+          id: 'p5_09', level: 'VD',
+          question: 'Mark the letter A, B, C, or D to indicate the sentence that is closest in meaning to the following sentence:\n"Many young people are interested in learning about foreign cultures."',
+          options: [
+            'Learning about foreign cultures appeals to many young people.',
+            'Foreign cultures are not popular with young people.',
+            'Young people refuse to learn about foreign cultures.',
+            'Learning about foreign cultures is boring to young people.'
+          ],
+          answer: 0,
+          explanation: '"be interested in" (hứng thú với) tương đương với "appeal to sb" (thu hút ai đó).',
+          teacherNote: 'Ghi nhớ cụm "appeal to sb" = thu hút, hấp dẫn ai đó.'
+        },
+        {
+          id: 'p5_10', level: 'NB',
+          question: 'Mark the letter A, B, C, or D to indicate the correct arrangement of the sentences to make a meaningful exchange.\na. David: Pleased to meet you, Ms Linh.\nb. Nam: Ms Linh, this is my friend David from Canada.\nc. Ms Linh: Nice to meet you too, David. Welcome to Vietnam!',
+          options: ['b – a – c', 'a – b – c', 'b – c – a', 'c – b – a'],
+          answer: 0,
+          explanation: 'Nam giới thiệu David với cô Linh (b) → David chào cô Linh (a) → Cô Linh đáp lại bằng "too" (c).',
+          teacherNote: 'Chữ "too" ở câu (c) là dấu hiệu chắc chắn (c) phải đứng sau (a).'
+        },
+        {
+          id: 'p5_11', level: 'TH',
+          question: 'Mark the letter A, B, C, or D to indicate the sentence that best combines each pair of sentences:\n"Our neighbourhood organised a clean-up day. It brought residents closer together."',
+          options: [
+            'Our neighbourhood organised a clean-up day, which brought residents closer together.',
+            'Our neighbourhood organised a clean-up day, that brought residents closer together.',
+            'Our neighbourhood organised a clean-up day, who brought residents closer together.',
+            'Our neighbourhood organised a clean-up day, where brought residents closer together.'
+          ],
+          answer: 0,
+          explanation: 'Dùng ", which" thay cho cả mệnh đề phía trước (sự việc tổ chức ngày dọn dẹp đã gắn kết cư dân).',
+          teacherNote: 'Cấu trúc trọng tâm Unit 3: Clause + , which + V.'
+        },
+        {
+          id: 'p5_12', level: 'VD',
+          question: 'Mark the letter A, B, C, or D to indicate the sentence that is closest in meaning to the following sentence:\n"People should reduce their carbon footprint by using public transport."',
+          options: [
+            'Using public transport is a good way for people to lower their carbon footprint.',
+            'Public transport increases people\'s carbon footprint significantly.',
+            'People should avoid public transport to protect the environment.',
+            'Carbon footprint cannot be reduced by using buses or trains.'
+          ],
+          answer: 0,
+          explanation: '"reduce their carbon footprint" đồng nghĩa với "lower their carbon footprint".',
+          teacherNote: 'Paraphrase từ vựng: reduce = lower = cut down on.'
+        }
+      ],
+
+      // -------------------- PART 6: PRONUNCIATION UNITS 4–5 (12 QUESTIONS) --------------------
+      p6: [
+        {
+          id: 'p6_01', level: 'NB',
+          question: 'In natural connected speech, which word is typically UNSTRESSED in the sentence: "The city has grown rapidly over the years"?',
+          options: ['the', 'city', 'grown', 'rapidly'],
+          answer: 0,
+          explanation: 'Mạo từ "the" là từ chức năng (function word), thường không được nhấn trọng âm (unstressed) trong lời nói tự nhiên. Các từ "city", "grown", "rapidly" là từ nội dung (content words) nên được nhấn.',
+          teacherNote: 'Unit 4: Unstressed words in connected speech — mạo từ (a, an, the), giới từ (in, on, of), liên từ (and, but) thường không nhấn.'
+        },
+        {
+          id: 'p6_02', level: 'NB',
+          question: 'In which sentence is the auxiliary verb "do/does" STRESSED to show emphasis?',
+          options: [
+            'I DO want to apply for that internship!',
+            'Do you work in the city centre?',
+            'Where do they live?',
+            'What does your father do?'
+          ],
+          answer: 0,
+          explanation: 'Trong câu khẳng định "I DO want...", trợ động từ "do" được thêm vào và nhấn trọng âm mạnh để nhấn mạnh ý khẳng định (emphasis).',
+          teacherNote: 'Unit 5: Trợ động từ được nhấn mạnh trong 4 trường hợp: (1) phủ định, (2) nhấn mạnh khẳng định, (3) cuối câu trả lời ngắn, (4) đối lập.'
+        },
+        {
+          id: 'p6_03', level: 'TH',
+          question: 'In the dialogue below, why is the modal verb "CAN" stressed?\nA: "You can\'t speak French, can you?"\nB: "Actually, I CAN speak French quite fluently."',
+          options: [
+            'To contradict or correct the previous speaker\'s assumption.',
+            'Because modal verbs are always stressed in every sentence.',
+            'Because it is a function word in connected speech.',
+            'To show that the speaker is unsure.'
+          ],
+          answer: 0,
+          explanation: 'Người B nhấn mạnh "CAN" để bác bỏ/đính chính giả định sai của người A (expressing contrast/contradiction).',
+          teacherNote: 'Khi muốn phản bác ý kiến của người đối diện, ta nhấn mạnh vào trợ động từ/động từ khuyết thiếu.'
+        },
+        {
+          id: 'p6_04', level: 'NB',
+          question: 'Which of the following groups consists ONLY of words that are usually UNSTRESSED in connected speech?',
+          options: [
+            'a, of, and, to',
+            'urban, modern, build, fast',
+            'salary, office, manager, skill',
+            'never, always, cannot, mustn\'t'
+          ],
+          answer: 0,
+          explanation: 'a (mạo từ), of/to (giới từ), and (liên từ) đều là từ chức năng (function words) nên thường không nhấn trọng âm.',
+          teacherNote: 'Nhớ quy tắc vàng: Content words (Danh, Động, Tính, Trạng) = STRESSED; Function words = UNSTRESSED.'
+        },
+        {
+          id: 'p6_05', level: 'TH',
+          question: 'In which response is the auxiliary verb "have" STRESSED?',
+          options: [
+            'A: "Have you submitted your CV?" — B: "Yes, I HAVE."',
+            'I have worked here for three years.',
+            'They have built a new metro line.',
+            'We have to leave early.'
+          ],
+          answer: 0,
+          explanation: 'Trợ động từ đứng ở cuối câu trả lời ngắn ("Yes, I HAVE.") luôn được nhấn trọng âm và phát âm dạng mạnh (strong form).',
+          teacherNote: 'Trong câu trả lời ngắn (Yes, I do / Yes, she has / Yes, I can), trợ động từ cuối câu LUÔN có trọng âm.'
+        },
+        {
+          id: 'p6_06', level: 'NB',
+          question: 'In the sentence "He works in an office near the station", which words are usually UNSTRESSED?',
+          options: ['in, an, the', 'works, office, station', 'near, station, works', 'office, near, works'],
+          answer: 0,
+          explanation: 'Giới từ "in" và mạo từ "an", "the" là các từ chức năng không nhấn trọng âm.',
+          teacherNote: 'Các từ mang nghĩa chính như "works", "office", "station" luôn được nhấn để người nghe hiểu thông điệp.'
+        },
+        {
+          id: 'p6_07', level: 'TH',
+          question: 'In which sentence is the modal verb STRESSED because it is in the negative form?',
+          options: [
+            'You MUSTN\'T be late for your job interview.',
+            'You must submit the form by Friday.',
+            'She can type very fast.',
+            'They will arrive at 9 a.m.'
+          ],
+          answer: 0,
+          explanation: 'Các dạng phủ định của trợ động từ/động từ khuyết thiếu (mustn\'t, can\'t, won\'t, don\'t) thường được nhấn trọng âm để làm rõ nghĩa phủ định.',
+          teacherNote: 'Dạng phủ định luôn mang thông tin quan trọng nên được nhấn giọng.'
+        },
+        {
+          id: 'p6_08', level: 'NB',
+          question: 'In connected speech, how is the unstressed preposition "for" in "I\'ve lived here for five years" usually pronounced?',
+          options: ['/fə(r)/ (weak form)', '/fɔː(r)/ (strong form)', '/fɑː(r)/', '/fɜː(r)/'],
+          answer: 0,
+          explanation: 'Khi không nhấn trọng âm trong câu, "for" được đọc ở dạng yếu (weak form) với âm schwa /ə/: /fə(r)/.',
+          teacherNote: 'Âm schwa /ə/ là "linh hồn" của các từ không nhấn trọng âm trong tiếng Anh.'
+        },
+        {
+          id: 'p6_09', level: 'TH',
+          question: 'Identify the stressed auxiliary in the sentence: "She didn\'t get the promotion, but her colleague DID."',
+          options: ['DID (at the end, showing contrast)', 'get (main verb)', 'her (possessive adjective)', 'but (conjunction)'],
+          answer: 0,
+          explanation: 'Trợ động từ "DID" ở cuối câu thay thế cho cả cụm động từ trước đó và thể hiện sự đối lập nên được nhấn mạnh.',
+          teacherNote: 'Trợ động từ đứng cuối mệnh đề đối lập luôn mang trọng âm.'
+        },
+        {
+          id: 'p6_10', level: 'NB',
+          question: 'Which word in "Urbanisation brings both benefits and challenges" is typically UNSTRESSED?',
+          options: ['and', 'Urbanisation', 'benefits', 'challenges'],
+          answer: 0,
+          explanation: 'Liên từ "and" là từ chức năng, thường đọc lướt thành /ən/ hoặc /ənd/ không nhấn trọng âm.',
+          teacherNote: 'Liên từ "and" hầu như luôn đọc yếu trong lời nói tự nhiên.'
+        },
+        {
+          id: 'p6_11', level: 'TH',
+          question: 'In the sentence "Can you help me with my CV?", why is "Can" usually UNSTRESSED?',
+          options: [
+            'It is a normal polite request with no contrast or special emphasis.',
+            'Modal verbs can never be stressed in questions.',
+            'It is at the beginning of a sentence.',
+            'It is a content word.'
+          ],
+          answer: 0,
+          explanation: 'Trong câu hỏi yêu cầu thông thường, "Can" đọc yếu (/kən/) vì trọng âm rơi vào các từ nội dung (help, CV).',
+          teacherNote: 'Phân biệt: "Can /kən/ you help me?" (không nhấn) vs "Yes, I CAN /kæn/." (có nhấn).'
+        },
+        {
+          id: 'p6_12', level: 'TH',
+          question: 'Which underlined word in the sentence is STRESSED?\n"I\'m afraid I <u>can\'t</u> attend <u>the</u> meeting <u>at</u> 3 p.m., <u>but</u> I\'ll send my report."',
+          options: ['can\'t', 'the', 'at', 'but'],
+          answer: 0,
+          explanation: '"can\'t" là động từ khuyết thiếu phủ định nên được nhấn trọng âm; "the", "at", "but" đều là từ chức năng không nhấn.',
+          teacherNote: 'Nhớ nhanh: phủ định (can\'t, don\'t, won\'t) = NHẤN!'
+        }
+      ],
+
+      // -------------------- PART 7: COMMUNICATION UNITS 4–5 (12 QUESTIONS) --------------------
+      p7: [
+        {
+          id: 'p7_01', level: 'NB',
+          question: 'Resident: "Excuse me, I\'m sorry to say this, but the construction noise next door has been going on since 6 a.m."\nManager: "_______ We\'ll ask the workers to start later from tomorrow."',
+          options: [
+            'I\'m terribly sorry for the inconvenience.',
+            'Congratulations on your new house!',
+            'Don\'t worry, you\'ll pass the interview.',
+            'Nice to meet you too.'
+          ],
+          answer: 0,
+          explanation: 'Đáp lại lời phàn nàn (Unit 4: Making complaints & responding) bằng lời xin lỗi chân thành và hướng khắc phục.',
+          teacherNote: 'Mẫu đáp lại lời phàn nàn lịch sự: I\'m terribly sorry for the inconvenience / We apologise for the trouble.'
+        },
+        {
+          id: 'p7_02', level: 'NB',
+          question: 'Lan: "I\'m really nervous about my job interview tomorrow. What if I forget what to say?"\nMai: "_______ You\'ve prepared thoroughly and your CV is impressive."',
+          options: [
+            'Take a deep breath. I\'m sure you\'ll do great!',
+            'I\'m afraid I have a complaint to make.',
+            'You should complain to the manager.',
+            'That\'s none of my concern.'
+          ],
+          answer: 0,
+          explanation: 'Đáp lại sự lo lắng (Unit 5: Expressing anxiety & responding) bằng lời động viên, trấn an.',
+          teacherNote: 'Mẫu câu trấn an Unit 5: Don\'t worry / Take a deep breath / Everything will be fine / You\'ve got this!'
+        },
+        {
+          id: 'p7_03', level: 'TH',
+          question: 'Customer: "_______ I ordered a medium coffee twenty minutes ago, and it still hasn\'t arrived."\nWaiter: "I do apologise, sir. I\'ll check on it right away."',
+          options: [
+            'Excuse me, I hate to bother you, but',
+            'I\'m over the moon because',
+            'I\'d like to introduce myself, and',
+            'I\'m so worried about my exam, so'
+          ],
+          answer: 0,
+          explanation: 'Cách mở đầu lời phàn nàn lịch sự: "Excuse me, I hate to bother you, but..." (Xin lỗi làm phiền, nhưng...).',
+          teacherNote: 'Trong tiếng Anh giao tiếp, người ta thường "làm mềm" lời phàn nàn bằng "I\'m sorry to say this, but..." hoặc "I hate to bother you, but...".'
+        },
+        {
+          id: 'p7_04', level: 'TH',
+          question: 'Nam: "I\'m a bit anxious about moving to a huge city like Ho Chi Minh City for university."\nAunt Hoa: "_______"',
+          options: [
+            'It\'s completely normal to feel that way, but you\'ll adapt quickly.',
+            'I\'m sorry for the delay in our service.',
+            'I promise I\'ll fix the air conditioner.',
+            'How dare you say that!'
+          ],
+          answer: 0,
+          explanation: 'Thể hiện sự đồng cảm và trấn an khi người khác bày tỏ sự lo lắng (anxious).',
+          teacherNote: 'Từ khóa: "anxious" = lo lắng (Unit 5).'
+        },
+        {
+          id: 'p7_05', level: 'NB',
+          question: 'Tenant: "I\'m afraid there\'s a problem with the water pipe in my apartment. It\'s leaking badly."\nLandlord: "_______"',
+          options: [
+            'I\'m sorry about that. I\'ll send a plumber over this afternoon.',
+            'Good luck with your presentation!',
+            'I\'m really stressed out about my workload.',
+            'You\'re welcome.'
+          ],
+          answer: 0,
+          explanation: 'Chủ nhà xin lỗi và đưa ra giải pháp ngay lập tức (gửi thợ sửa ống nước).',
+          teacherNote: 'Đáp lại lời phàn nàn tốt luôn gồm: Xin lỗi + Hành động khắc phục.'
+        },
+        {
+          id: 'p7_06', level: 'TH',
+          question: 'Minh: "_______ The deadline for the project is tomorrow, and my laptop just crashed!"\nKhoa: "Calm down! Let\'s see if we can recover the files from your cloud drive."',
+          options: [
+            'I\'m freaking out right now!',
+            'I\'m thrilled to bits!',
+            'I\'d like to make a complaint about the hotel.',
+            'Pleased to meet you!'
+          ],
+          answer: 0,
+          explanation: '"I\'m freaking out" (Mình đang hoảng loạn/lo phát điên lên đây) khớp với câu trấn an "Calm down!" của bạn.',
+          teacherNote: 'Các cách bày tỏ lo lắng: I\'m worried/anxious/nervous about..., I\'m stressed out, I\'m freaking out.'
+        },
+        {
+          id: 'p7_07', level: 'NB',
+          question: 'Passenger: "Excuse me, the bus is always 20 minutes late on this route."\nStaff: "_______"',
+          options: [
+            'We sincerely apologise for the delay. Heavy traffic has affected our schedule.',
+            'Don\'t worry about your exam results.',
+            'Congratulations on your promotion!',
+            'I predict it will rain tomorrow.'
+          ],
+          answer: 0,
+          explanation: 'Lời xin lỗi trang trọng của nhân viên trước lời phàn nàn về xe buýt trễ giờ.',
+          teacherNote: '"sincerely apologise" = chân thành xin lỗi.'
+        },
+        {
+          id: 'p7_08', level: 'TH',
+          question: 'Vy: "Do you think I\'ll be able to handle a part-time job and Grade 12 studies at the same time? I\'m quite worried."\nMom: "_______"',
+          options: [
+            'Don\'t stress too much. If you manage your time well, you\'ll be fine.',
+            'I\'m sorry to complain, but you\'re too loud.',
+            'We\'ll replace the faulty item immediately.',
+            'That\'s a terrible complaint.'
+          ],
+          answer: 0,
+          explanation: 'Lời khuyên và trấn an ấm áp từ người mẹ khi con gái lo lắng việc cân bằng học tập và làm thêm.',
+          teacherNote: 'Nhận diện ngữ cảnh gia đình (Mom - Vy) để chọn giọng điệu tự nhiên.'
+        },
+        {
+          id: 'p7_09', level: 'NB',
+          question: 'Guest: "I\'m not satisfied with the Wi-Fi connection in my room. It keeps disconnecting."\nReceptionist: "_______"',
+          options: [
+            'I\'m very sorry to hear that. Let me reset the router for you right now.',
+            'You shouldn\'t worry about your interview.',
+            'It\'s a pleasure to meet you.',
+            'I\'m so happy for you!'
+          ],
+          answer: 0,
+          explanation: 'Lễ tân khách sạn tiếp nhận phàn nàn về Wi-Fi và xử lý ngay.',
+          teacherNote: 'Cụm "I\'m not satisfied with..." = Tôi không hài lòng với... (dấu hiệu lời phàn nàn).'
+        },
+        {
+          id: 'p7_10', level: 'TH',
+          question: 'Duc: "What\'s the matter? You look really tense."\nHanh: "_______"',
+          options: [
+            'I\'m worried that I won\'t meet the sales target this month.',
+            'I\'m sorry for the inconvenience caused.',
+            'Thank you for introducing me to your boss.',
+            'The more the merrier!'
+          ],
+          answer: 0,
+          explanation: 'Câu hỏi "You look really tense" (Bạn trông căng thẳng quá) → đáp bằng lý do khiến mình lo lắng.',
+          teacherNote: '"tense" = căng thẳng, lo âu.'
+        },
+        {
+          id: 'p7_11', level: 'NB',
+          question: 'Neighbour: "Sorry to trouble you, but your music is a bit too loud for this late hour."\nStudent: "_______"',
+          options: [
+            'Oh, I\'m so sorry! I\'ll turn it down immediately.',
+            'Good luck with your work!',
+            'I\'m anxious about the traffic jam.',
+            'That\'s wonderful news!'
+          ],
+          answer: 0,
+          explanation: 'Xin lỗi và giảm âm lượng ngay khi hàng xóm phàn nàn về tiếng ồn.',
+          teacherNote: '"turn it down" = vặn nhỏ âm lượng xuống.'
+        },
+        {
+          id: 'p7_12', level: 'TH',
+          question: 'Tuan: "My hands are shaking. I\'ve never given a presentation in front of 200 people before."\nLinh: "_______"',
+          options: [
+            'Try to relax. Once you start speaking, your nerves will disappear.',
+            'I\'d like to complain about the microphone.',
+            'I apologise for being late.',
+            'No, I haven\'t met him yet.'
+          ],
+          answer: 0,
+          explanation: 'Động viên, trấn an bạn đang run trước khi thuyết trình.',
+          teacherNote: '"your nerves will disappear" = cảm giác hồi hộp của bạn sẽ tan biến.'
+        }
+      ],
+
+      // -------------------- PART 8: READING UNITS 4–5 (2 PASSAGES = 10 QUESTIONS) --------------------
+      p8: [
+        {
+          passageId: 'p8_pass_1',
+          title: 'Passage 1: Smart Cities and the Future of Urbanisation (Unit 4)',
+          topic: 'Unit 4: Urbanisation',
+          passage: `Over the past fifty years, urbanisation has reshaped the way humans live, work, and interact. Today, more than half of the world's population resides in urban areas, and the United Nations estimates that this figure will rise to nearly 70 per cent by 2050. While cities offer unmatched access to higher education, healthcare, and career opportunities, rapid population growth also brings serious pressures, including traffic congestion, air pollution, and a shortage of affordable housing.
+
+To address these challenges, urban planners around the globe are turning to the "smart city" model. A smart city integrates digital technology and data analytics into everyday infrastructure to improve efficiency and residents' quality of life. For instance, intelligent traffic lights can monitor real-time vehicle flow and adjust signal timings automatically, reducing commuting times and lowering carbon emissions. Similarly, smart energy grids balance electricity supply and demand by incorporating renewable sources such as solar and wind power.
+
+However, experts emphasise that technology alone cannot solve every urban issue. A truly livable city must also prioritise green public spaces, reliable public transport, and inclusive housing policies so that low-income families are not pushed out of city centres. When modern innovation goes hand in hand with people-centred urban planning, cities can become healthier, safer, and more sustainable places for everyone.`,
+          questions: [
+            {
+              id: 'p8_01', level: 'NB',
+              question: 'According to the United Nations, what percentage of the world\'s population is expected to live in urban areas by 2050?',
+              options: ['Nearly 70%', 'More than 50%', 'Around 30%', 'Exactly 85%'],
+              answer: 0,
+              explanation: 'Đoạn 1: "the United Nations estimates that this figure will rise to nearly 70 per cent by 2050."',
+              teacherNote: 'Phân biệt số liệu hiện tại (more than half) và dự báo năm 2050 (nearly 70%).'
+            },
+            {
+              id: 'p8_02', level: 'NB',
+              question: 'Which of the following is NOT mentioned as a pressure caused by rapid urban population growth?',
+              options: [
+                'A decline in higher education',
+                'Traffic congestion',
+                'Air pollution',
+                'A shortage of affordable housing'
+              ],
+              answer: 0,
+              explanation: 'Đoạn 1 nói thành phố mang lại cơ hội giáo dục đại học (unmatched access to higher education), không phải sự suy giảm giáo dục.',
+              teacherNote: 'Chú ý chữ "NOT mentioned" để không chọn nhầm đáp án có trong bài.'
+            },
+            {
+              id: 'p8_03', level: 'TH',
+              question: 'How do intelligent traffic lights help improve city life?',
+              options: [
+                'By adjusting signals based on real-time traffic to cut commuting times and emissions.',
+                'By replacing all private cars with electric trains.',
+                'By generating solar and wind power for residential buildings.',
+                'By building wider highways in rural areas.'
+              ],
+              answer: 0,
+              explanation: 'Đoạn 2: "monitor real-time vehicle flow and adjust signal timings automatically, reducing commuting times and lowering carbon emissions."',
+              teacherNote: 'Đọc kỹ câu ví dụ bắt đầu bằng "For instance" ở đoạn 2.'
+            },
+            {
+              id: 'p8_04', level: 'VD',
+              question: 'The phrase "goes hand in hand with" in paragraph 3 is closest in meaning to _______.',
+              options: ['works closely together with', 'competes strongly against', 'replaces completely', 'depends financially on'],
+              answer: 0,
+              explanation: 'Thành ngữ "go hand in hand with" nghĩa là đi đôi với, kết hợp chặt chẽ cùng với.',
+              teacherNote: 'Ghi nhớ thành ngữ hay: "go hand in hand with" = song hành, gắn liền với.'
+            },
+            {
+              id: 'p8_05', level: 'VD',
+              question: 'What is the main message of paragraph 3?',
+              options: [
+                'Sustainable cities need both smart technology and people-centred policies.',
+                'Digital technology is too expensive for developing cities.',
+                'Low-income families should move to the suburbs.',
+                'Green parks are more important than public transport.'
+              ],
+              answer: 0,
+              explanation: 'Đoạn 3 nhấn mạnh công nghệ đơn thuần không đủ mà cần đi đôi với quy hoạch lấy con người làm trung tâm (công viên xanh, giao thông công cộng, nhà ở bao trùm).',
+              teacherNote: 'Câu cuối đoạn 3 tóm tắt trọn vẹn ý chính của đoạn.'
+            }
+          ]
+        },
+        {
+          passageId: 'p8_pass_2',
+          title: 'Passage 2: Soft Skills in the Modern Workplace (Unit 5)',
+          topic: 'Unit 5: The world of work',
+          passage: `In today's rapidly evolving job market, technical qualifications and university degrees are no longer the only criteria employers look for. While hard skills—such as coding, accounting, or operating machinery—help candidates get noticed during the initial screening, soft skills often determine who gets hired and who thrives in the long run.
+
+Soft skills are interpersonal and personal attributes that enable individuals to work effectively with others. Communication, teamwork, adaptability, and emotional intelligence are among the most sought-after qualities across industries. Because artificial intelligence and automation are increasingly taking over routine technical tasks, human-centred abilities like creative problem-solving and empathy have become more valuable than ever.
+
+Fortunately, unlike fixed personality traits, soft skills can be developed through practice and reflection. High school and university students can build these skills early by participating in group projects, volunteering for community initiatives, or taking on part-time jobs. Employers consistently report that candidates who combine solid professional knowledge with strong soft skills adapt faster to workplace changes and contribute more positively to team culture.`,
+          questions: [
+            {
+              id: 'p8_06', level: 'NB',
+              question: 'Which of the following is given as an example of a "hard skill" in paragraph 1?',
+              options: ['Accounting', 'Teamwork', 'Emotional intelligence', 'Adaptability'],
+              answer: 0,
+              explanation: 'Đoạn 1: "hard skills—such as coding, accounting, or operating machinery".',
+              teacherNote: 'Hard skills = kỹ năng chuyên môn/kỹ thuật; Soft skills = kỹ năng mềm.'
+            },
+            {
+              id: 'p8_07', level: 'NB',
+              question: 'Why have human-centred abilities become more valuable today according to paragraph 2?',
+              options: [
+                'Because AI and automation are increasingly handling routine technical tasks.',
+                'Because universities have stopped teaching hard skills.',
+                'Because employers no longer read candidates\' CVs.',
+                'Because remote work requires no communication.'
+              ],
+              answer: 0,
+              explanation: 'Đoạn 2: "Because artificial intelligence and automation are increasingly taking over routine technical tasks, human-centred abilities... have become more valuable than ever."',
+              teacherNote: 'Tìm từ nối chỉ nguyên nhân "Because" trong đoạn 2.'
+            },
+            {
+              id: 'p8_08', level: 'TH',
+              question: 'According to paragraph 3, how can students develop soft skills early?',
+              options: [
+                'By joining group projects, volunteering, or working part-time.',
+                'By memorising textbooks without interacting with others.',
+                'By waiting until they become company managers.',
+                'By avoiding community initiatives.'
+              ],
+              answer: 0,
+              explanation: 'Đoạn 3: "by participating in group projects, volunteering for community initiatives, or taking on part-time jobs."',
+              teacherNote: 'Chi tiết liệt kê rõ ràng ở câu 2 đoạn 3.'
+            },
+            {
+              id: 'p8_09', level: 'VD',
+              question: 'The word "thrives" in paragraph 1 is closest in meaning to _______.',
+              options: ['succeeds and grows well', 'struggles financially', 'quits early', 'works alone'],
+              answer: 0,
+              explanation: '"thrive in the long run" nghĩa là phát triển mạnh mẽ và thành công về lâu dài.',
+              teacherNote: 'Đoán nghĩa qua sự đối lập: hard skills giúp được chú ý ban đầu, soft skills giúp thành công lâu dài.'
+            },
+            {
+              id: 'p8_10', level: 'VD',
+              question: 'Which statement would the author most likely agree with?',
+              options: [
+                'A balance of technical expertise and soft skills makes a candidate most competitive.',
+                'Soft skills are inherited at birth and cannot be learned.',
+                'Hard skills are completely useless in the age of AI.',
+                'Part-time jobs distract students from building career skills.'
+              ],
+              answer: 0,
+              explanation: 'Câu cuối bài khẳng định: ứng viên kết hợp kiến thức chuyên môn vững với kỹ năng mềm tốt sẽ thích nghi nhanh và đóng góp tích cực nhất.',
+              teacherNote: 'Loại các đáp án mang tính cực đoan ("completely useless", "cannot be learned").'
+            }
+          ]
+        }
+      ],
+
+      // -------------------- PART 9: WRITING UNITS 4–5 (12 QUESTIONS) --------------------
+      p9: [
+        {
+          id: 'p9_01', level: 'NB',
+          question: 'Mark the letter A, B, C, or D to indicate the sentence that is closest in meaning to the following sentence:\n"As cities become more crowded, the cost of living rises."',
+          options: [
+            'The more crowded cities become, the higher the cost of living rises.',
+            'The more crowded cities become, the more high the cost of living rises.',
+            'More crowded cities become, higher the cost of living rises.',
+            'The most crowded cities become, the highest the cost of living rises.'
+          ],
+          answer: 0,
+          explanation: 'Cấu trúc so sánh kép Unit 4: "The + so sánh hơn + S + V, the + so sánh hơn + S + V". Tính từ ngắn "high" → "higher" (không dùng "more high").',
+          teacherNote: 'Luôn kiểm tra đủ cả 2 chữ "The" ở đầu hai vế của câu so sánh kép.'
+        },
+        {
+          id: 'p9_02', level: 'TH',
+          question: 'Mark the letter A, B, C, or D to indicate the sentence that is closest in meaning to the following sentence:\n"The last time I visited my hometown was five years ago."',
+          options: [
+            'I haven\'t visited my hometown for five years.',
+            'I have visited my hometown for five years.',
+            'I didn\'t visit my hometown since five years.',
+            'I haven\'t visited my hometown since five years.'
+          ],
+          answer: 0,
+          explanation: '"The last time S + V2/ed + was + [khoảng thời gian] + ago" = "S + haven\'t/hasn\'t + V3/ed + for + [khoảng thời gian]".',
+          teacherNote: 'Nhớ phân biệt: "for + khoảng thời gian" (for five years), "since + mốc thời gian" (since 2021).'
+        },
+        {
+          id: 'p9_03', level: 'VD',
+          question: 'Mark the letter A, B, C, or D to indicate the correct arrangement of the sentences to make a formal job application letter.\na. I am writing to apply for the position of Part-time Receptionist advertised on your website.\nb. Dear Hiring Manager,\nc. I have enclosed my CV and would welcome the opportunity to attend an interview.\nd. Last summer, I worked as a customer service volunteer, which helped me develop strong communication skills.\ne. Yours faithfully, Nguyen Minh Anh.',
+          options: ['b – a – d – c – e', 'b – d – a – c – e', 'b – a – c – d – e', 'a – b – d – c – e'],
+          answer: 0,
+          explanation: 'Bố cục thư xin việc chuẩn Unit 5: Chào (b) → Mục đích viết thư (a) → Kinh nghiệm/Kỹ năng (d) → Đính kèm CV & mong phỏng vấn (c) → Kết thư (e).',
+          teacherNote: 'Với "Dear Hiring Manager," (không rõ tên), lời chào kết chuẩn là "Yours faithfully,".'
+        },
+        {
+          id: 'p9_04', level: 'NB',
+          question: 'Mark the letter A, B, C, or D to indicate the sentence that best combines each pair of sentences:\n"The salary was modest. However, she accepted the job to gain experience."',
+          options: [
+            'Although the salary was modest, she accepted the job to gain experience.',
+            'Because the salary was modest, she accepted the job to gain experience.',
+            'Despite the salary was modest, she accepted the job to gain experience.',
+            'The salary was modest, so she accepted the job to gain experience.'
+          ],
+          answer: 0,
+          explanation: 'Hai vế tương phản + theo sau là mệnh đề (the salary was modest) → dùng "Although". Loại C vì "Despite" không đi với mệnh đề.',
+          teacherNote: 'Kiểm tra sau liên từ là S + V hay cụm danh từ để chọn Although hay Despite.'
+        },
+        {
+          id: 'p9_05', level: 'TH',
+          question: 'Mark the letter A, B, C, or D to indicate the sentence that is closest in meaning to the following sentence:\n"If you practise public speaking more often, you will feel more confident."',
+          options: [
+            'The more often you practise public speaking, the more confident you will feel.',
+            'The more often you practise public speaking, the less confident you will feel.',
+            'The most often you practise public speaking, the most confident you will feel.',
+            'More often you practise public speaking, more confident you will feel.'
+          ],
+          answer: 0,
+          explanation: 'Biến đổi câu điều kiện chỉ tỉ lệ thuận sang so sánh kép: "The more often..., the more confident...".',
+          teacherNote: 'Đảm bảo đúng nghĩa tỉ lệ thuận (more... more...) chứ không bị ngược thành "less".'
+        },
+        {
+          id: 'p9_06', level: 'VD',
+          question: 'Mark the letter A, B, C, or D to indicate the sentence that best combines each pair of sentences:\n"Urban green spaces are shrinking. Therefore, city residents have fewer places to relax."',
+          options: [
+            'Because urban green spaces are shrinking, city residents have fewer places to relax.',
+            'Although urban green spaces are shrinking, city residents have fewer places to relax.',
+            'Urban green spaces are shrinking, yet city residents have fewer places to relax.',
+            'Unless urban green spaces are shrinking, city residents have fewer places to relax.'
+          ],
+          answer: 0,
+          explanation: '"Therefore" chỉ quan hệ nguyên nhân – kết quả, tương đương với mệnh đề nguyên nhân bắt đầu bằng "Because".',
+          teacherNote: 'A. Therefore, B = Because A, B = A, so B.'
+        },
+        {
+          id: 'p9_07', level: 'NB',
+          question: 'Mark the letter A, B, C, or D to indicate the correct order of words to make a meaningful sentence:\n"has / the / government / invested / heavily / public / in / transport / ."',
+          options: [
+            'The government has invested heavily in public transport.',
+            'The government has heavily public transport invested in.',
+            'Public transport has invested heavily in the government.',
+            'Heavily the government has invested in public transport.'
+          ],
+          answer: 0,
+          explanation: 'Trật tự chuẩn: S (The government) + has + V3 (invested) + Adv (heavily) + Prep phrase (in public transport).',
+          teacherNote: 'Nhớ cụm "invest heavily in sth" (đầu tư mạnh vào cái gì).'
+        },
+        {
+          id: 'p9_08', level: 'TH',
+          question: 'Mark the letter A, B, C, or D to indicate the correct arrangement of the sentences to make a meaningful exchange.\na. Lan: Don\'t worry! You\'ve practised your answers so well.\nb. Minh: Thanks, Lan. I feel a bit calmer now.\nc. Minh: I\'m really anxious about my interview with the HR manager.',
+          options: ['c – a – b', 'a – c – b', 'c – b – a', 'b – c – a'],
+          answer: 0,
+          explanation: 'Minh bày tỏ lo lắng (c) → Lan trấn an (a) → Minh cảm ơn vì thấy bình tĩnh hơn (b).',
+          teacherNote: 'Hội thoại 3 lượt chuẩn: Vấn đề/Cảm xúc → Phản hồi → Cảm ơn/Kết.'
+        },
+        {
+          id: 'p9_09', level: 'VD',
+          question: 'Mark the letter A, B, C, or D to indicate the sentence that is closest in meaning to the following sentence:\n"He started working as a graphic designer in 2020."',
+          options: [
+            'He has worked as a graphic designer since 2020.',
+            'He worked as a graphic designer since 2020.',
+            'He has started working as a graphic designer since 2020.',
+            'He hasn\'t worked as a graphic designer since 2020.'
+          ],
+          answer: 0,
+          explanation: '"started + V-ing + in [năm]" = "has/have + V3/ed + since [năm]". Loại C vì không dùng "has started" với "since".',
+          teacherNote: 'Bỏ động từ "started" khi chuyển sang Hiện tại hoàn thành với "since/for".'
+        },
+        {
+          id: 'p9_10', level: 'NB',
+          question: 'Mark the letter A, B, C, or D to indicate the sentence that is closest in meaning to the following sentence:\n"In spite of the heavy traffic, she arrived at the office on time."',
+          options: [
+            'Although the traffic was heavy, she arrived at the office on time.',
+            'Because the traffic was heavy, she arrived at the office on time.',
+            'Even though the heavy traffic, she arrived at the office on time.',
+            'The traffic was heavy, so she arrived at the office on time.'
+          ],
+          answer: 0,
+          explanation: 'Chuyển cụm danh từ "In spite of the heavy traffic" thành mệnh đề "Although the traffic was heavy".',
+          teacherNote: 'Loại C vì "Even though" phải đi với mệnh đề (S + V).'
+        },
+        {
+          id: 'p9_11', level: 'TH',
+          question: 'Mark the letter A, B, C, or D to indicate the correct arrangement of the sentences to make a meaningful paragraph about urbanisation.\na. On the other hand, rapid urban growth puts pressure on housing and traffic.\nb. Urbanisation brings both remarkable opportunities and notable challenges.\nc. On the one hand, cities provide better access to jobs, healthcare, and education.\nd. Therefore, careful urban planning is essential for sustainable development.',
+          options: ['b – c – a – d', 'b – a – c – d', 'c – a – b – d', 'b – d – c – a'],
+          answer: 0,
+          explanation: 'Câu chủ đề giới thiệu 2 mặt (b) → "On the one hand" (c) → "On the other hand" (a) → Kết luận "Therefore" (d).',
+          teacherNote: 'Cặp từ nối kinh điển: On the one hand... On the other hand... Therefore...'
+        },
+        {
+          id: 'p9_12', level: 'VD',
+          question: 'Mark the letter A, B, C, or D to indicate the sentence that best combines each pair of sentences:\n"He wants to get a well-paid job. He is taking an evening course in data analysis."',
+          options: [
+            'He is taking an evening course in data analysis so that he can get a well-paid job.',
+            'He is taking an evening course in data analysis although he wants to get a well-paid job.',
+            'He is taking an evening course in data analysis, or he can get a well-paid job.',
+            'He wants to get a well-paid job, however he is taking an evening course.'
+          ],
+          answer: 0,
+          explanation: 'Dùng liên từ chỉ mục đích "so that + S + can/could + V" để nối hành động và mục tiêu.',
+          teacherNote: 'Mệnh đề mục đích (Clause of purpose): so that / in order that + S + can/will + V.'
+        }
+      ]
+    };
+
+    // =========================================================================
+    // 3. STATE MANAGEMENT & LOCALSTORAGE PERSISTENCE
+    // =========================================================================
+    const STORAGE_BANK_KEY = 'eng12_hk1_bank_v1';
+    const STORAGE_PROGRESS_KEY = 'eng12_hk1_progress_v1';
+
+    let questionBank = loadBank();
+    let userProgress = loadProgress(); // { answers: { [qId]: { selected, correct } }, bookmarks: [qId] }
+
+    let appState = {
+      view: 'dashboard', // 'dashboard' | 'practice' | 'mock' | 'handbook'
+      showMatrix: false,
+      // Practice state
+      practiceSectionId: 'p1',
+      practiceUnitFilter: 'all', // 'all' | '1'..'5'
+      practiceLevelFilter: 'all', // 'all' | 'NB' | 'TH' | 'VD'
+      practiceStatusFilter: 'all', // 'all' | 'unanswered' | 'wrong' | 'bookmarked'
+      practiceMode: 'instant', // 'instant' | 'batch'
+      practiceIndex: 0,
+      practiceBatchAnswers: {}, // { [qId]: selectedIndex }
+      practiceBatchSubmitted: false,
+      // AI Generation state
+      aiGenerating: false,
+      aiStopRequested: false,
+      aiStatusText: '',
+      // Mock exam state
+      mockActive: false,
+      mockSubmitted: false,
+      mockQuestions: [], // flattened 40 items (reading items carry passageRef)
+      mockAnswers: {}, // { [idx]: optionIndex }
+      mockCurrentIdx: 0,
+      mockTimeLeft: 60 * 60, // 60 minutes in seconds
+      mockHideTimer: false,
+      mockTimerInterval: null
+    };
+
+    function loadBank() {
+      try {
+        const saved = localStorage.getItem(STORAGE_BANK_KEY);
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          // Merge to ensure all 9 keys exist
+          const merged = {};
+          SECTIONS.forEach(s => {
+            merged[s.id] = Array.isArray(parsed[s.id]) && parsed[s.id].length > 0 ? parsed[s.id] : structuredClone(INITIAL_BANK[s.id]);
+          });
+          return merged;
+        }
+      } catch (e) {
+        console.warn('Could not load saved bank, using default.', e);
+      }
+      return structuredClone(INITIAL_BANK);
+    }
+
+    function saveBank() {
+      try {
+        localStorage.setItem(STORAGE_BANK_KEY, JSON.stringify(questionBank));
+      } catch (e) {
+        showToast('Không thể lưu vào trình duyệt (bộ nhớ đầy). Hãy xuất file JSON để sao lưu.', 'error');
+      }
+    }
+
+    function loadProgress() {
+      try {
+        const saved = localStorage.getItem(STORAGE_PROGRESS_KEY);
+        if (saved) return JSON.parse(saved);
+      } catch (e) {}
+      return { answers: {}, bookmarks: [] };
+    }
+
+    function saveProgress() {
+      try {
+        localStorage.setItem(STORAGE_PROGRESS_KEY, JSON.stringify(userProgress));
+      } catch (e) {}
+    }
+
+    // Helper: Get flattened list of questions for any section
+    function getSectionQuestions(sectionId) {
+      const sec = SECTIONS.find(s => s.id === sectionId);
+      if (!sec) return [];
+      if (sec.type === 'reading') {
+        const flat = [];
+        (questionBank[sectionId] || []).forEach((p, pIdx) => {
+          (p.questions || []).forEach((q, qIdx) => {
+            flat.push({
+              ...q,
+              passageId: p.passageId,
+              passageTitle: p.title,
+              passageTopic: p.topic,
+              passageText: p.passage,
+              passageQuestionNum: qIdx + 1,
+              passageTotal: p.questions.length
+            });
+          });
+        });
+        return flat;
+      }
+      return questionBank[sectionId] || [];
+    }
+
+    function getSectionStats(sectionId) {
+      const qs = getSectionQuestions(sectionId);
+      const total = qs.length;
+      let answered = 0;
+      let correct = 0;
+      qs.forEach(q => {
+        const rec = userProgress.answers[q.id];
+        if (rec) {
+          answered++;
+          if (rec.correct) correct++;
+        }
+      });
+      return {
+        total,
+        answered,
+        correct,
+        accuracy: answered > 0 ? Math.round((correct / answered) * 100) : 0
+      };
+    }
+
+    // =========================================================================
+    // 4. UI UTILITIES: TOAST, CONFIRM MODAL, FONT SIZE, NAVIGATION
+    // =========================================================================
+    function showToast(message, type = 'info') {
+      const container = document.getElementById('toast-container');
+      const el = document.createElement('div');
+      const colors = {
+        info: 'bg-ink text-white',
+        success: 'bg-correct text-white',
+        error: 'bg-wrong text-white',
+        warn: 'bg-terracotta text-white'
+      };
+      el.className = `${colors[type] || colors.info} px-4 py-3 rounded-xl shadow-lg text-sm font-medium flex items-center gap-2 transition-all duration-300`;
+      el.textContent = message;
+      container.appendChild(el);
+      setTimeout(() => {
+        el.style.opacity = '0';
+        setTimeout(() => el.remove(), 300);
+      }, 3600);
+    }
+
+    let confirmCallback = null;
+    function openConfirmModal(title, msg, onConfirm) {
+      document.getElementById('confirm-title').textContent = title;
+      document.getElementById('confirm-msg').textContent = msg;
+      confirmCallback = onConfirm;
+      const modal = document.getElementById('confirm-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+    function closeConfirmModal() {
+      const modal = document.getElementById('confirm-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      confirmCallback = null;
+    }
+    document.getElementById('confirm-ok-btn').addEventListener('click', () => {
+      if (confirmCallback) confirmCallback();
+      closeConfirmModal();
+    });
+
+    function setFontSize(size) {
+      const map = { sm: '14.5px', md: '16px', lg: '18.5px' };
+      document.documentElement.style.setProperty('--base-font-size', map[size] || '16px');
+      ['sm', 'md', 'lg'].forEach(k => {
+        const btn = document.getElementById('fs-' + k);
+        if (k === size) {
+          btn.className = 'px-2 py-1 text-xs font-semibold rounded-lg transition-colors bg-sage text-white';
+        } else {
+          btn.className = 'px-2 py-1 text-xs font-semibold rounded-lg transition-colors text-inkMuted hover:text-ink';
+        }
+      });
+    }
+
+    function navigate(view, sectionId = null) {
+      if (appState.mockActive && !appState.mockSubmitted && view !== 'mock') {
+        openConfirmModal(
+          'Rời khỏi bài thi thử?',
+          'Đồng hồ vẫn đang chạy. Bạn có chắc muốn tạm rời phòng thi thử không? (Bài làm hiện tại vẫn được giữ nguyên).',
+          () => {
+            appState.view = view;
+            if (sectionId) setPracticeSection(sectionId);
+            render();
+          }
+        );
+        return;
+      }
+      appState.view = view;
+      if (sectionId) setPracticeSection(sectionId);
+      render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function setPracticeSection(sectionId) {
+      appState.practiceSectionId = sectionId;
+      appState.practiceUnitFilter = 'all';
+      appState.practiceLevelFilter = 'all';
+      appState.practiceStatusFilter = 'all';
+      appState.practiceIndex = 0;
+      appState.practiceBatchAnswers = {};
+      appState.practiceBatchSubmitted = false;
+    }
+
+    function updateNavHighlights() {
+      document.querySelectorAll('.nav-btn').forEach(btn => {
+        const target = btn.getAttribute('data-nav');
+        if (target === appState.view) {
+          btn.classList.add('bg-sage', 'text-white');
+          btn.classList.remove('text-inkMuted', 'hover:text-ink', 'hover:bg-paper');
+        } else {
+          btn.classList.remove('bg-sage', 'text-white');
+          btn.classList.add('text-inkMuted', 'hover:text-ink', 'hover:bg-paper');
+        }
+      });
+    }
+
+    // =========================================================================
+    // 5. RENDER ROUTER
+    // =========================================================================
+    function render() {
+      updateNavHighlights();
+      const main = document.getElementById('app-main');
+      if (appState.view === 'dashboard') {
+        main.innerHTML = renderDashboard();
+      } else if (appState.view === 'practice') {
+        main.innerHTML = renderPractice();
+      } else if (appState.view === 'mock') {
+        main.innerHTML = renderMockExam();
+      } else if (appState.view === 'handbook') {
+        main.innerHTML = renderHandbook();
+      }
+    }
+
+    // =========================================================================
+    // 6. VIEW 1: DASHBOARD (TỔNG QUAN)
+    // =========================================================================
+    function renderDashboard() {
+      let totalBank = 0;
+      let totalAnswered = 0;
+      let totalCorrect = 0;
+      SECTIONS.forEach(s => {
+        const st = getSectionStats(s.id);
+        totalBank += st.total;
+        totalAnswered += st.answered;
+        totalCorrect += st.correct;
+      });
+      const overallAcc = totalAnswered > 0 ? Math.round((totalCorrect / totalAnswered) * 100) : 0;
+
+      return `
+        <!-- Hero Greeting Card -->
+        <section class="bg-white border border-borderWarm rounded-2xl p-6 sm:p-8 shadow-card notebook-accent mb-6">
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+            <div class="max-w-2xl">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sageLight text-sage text-xs font-semibold mb-3">
+                <span>Lời nhắn từ thầy cô</span>
+                <span>·</span>
+                <span>Học kỳ 1 · Global Success 12</span>
+              </div>
+              <h1 class="font-editorial text-2xl sm:text-3xl font-bold text-ink leading-snug">
+                Ôn tập chậm rãi, chắc từng mảng kiến thức
+              </h1>
+              <p class="text-sm sm:text-base text-inkMuted mt-2.5 leading-relaxed">
+                Hệ thống được thiết kế bám sát <strong class="text-ink">9 phần trong Ma trận đề thi Học kỳ 1</strong> (Units 1–5). Mỗi phần đều có sẵn câu hỏi trọng tâm kèm giải thích chi tiết, và thầy cô có thể bấm <strong class="text-sage">Soạn thêm bằng Trợ giảng AI</strong> để mở rộng ngân hàng lên đủ 100 câu/phần.
+              </p>
+              <div class="flex flex-wrap gap-3 mt-5">
+                <button onclick="navigate('mock')" class="px-5 py-2.5 rounded-xl bg-sage hover:bg-sageDark text-white text-sm font-medium shadow-soft transition-colors flex items-center gap-2">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                  Làm đề Thi thử 40 câu (60 phút)
+                </button>
+                <button onclick="toggleMatrix()" class="px-4 py-2.5 rounded-xl bg-paper hover:bg-borderWarm/40 border border-borderWarm text-ink text-sm font-medium transition-colors">
+                  ${appState.showMatrix ? 'Ẩn bảng Ma trận đề thi' : 'Xem Ma trận đề thi HK1 chuẩn'}
+                </button>
+              </div>
+            </div>
+
+            <!-- Summary Metrics -->
+            <div class="grid grid-cols-3 gap-3 shrink-0">
+              <div class="bg-paper border border-borderWarm rounded-xl p-3.5 text-center min-w-[95px]">
+                <div class="text-xs text-inkMuted">Ngân hàng</div>
+                <div class="font-editorial text-2xl font-bold text-sage mt-1">${totalBank}</div>
+                <div class="text-[11px] text-inkMuted">/ 900 câu</div>
+              </div>
+              <div class="bg-paper border border-borderWarm rounded-xl p-3.5 text-center min-w-[95px]">
+                <div class="text-xs text-inkMuted">Đã luyện</div>
+                <div class="font-editorial text-2xl font-bold text-ink mt-1">${totalAnswered}</div>
+                <div class="text-[11px] text-inkMuted">câu hỏi</div>
+              </div>
+              <div class="bg-paper border border-borderWarm rounded-xl p-3.5 text-center min-w-[95px]">
+                <div class="text-xs text-inkMuted">Chính xác</div>
+                <div class="font-editorial text-2xl font-bold text-terracotta mt-1">${overallAcc}%</div>
+                <div class="text-[11px] text-inkMuted">tỉ lệ đúng</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Collapsible Official Matrix Table -->
+        ${appState.showMatrix ? renderMatrixTable() : ''}
+
+        <!-- 9 Sections Grid -->
+        <div class="flex items-center justify-between mb-4">
+          <h2 class="font-editorial text-xl font-bold text-ink">9 Phần ôn tập theo Ma trận</h2>
+          <span class="text-xs text-inkMuted">Chọn một phần để bắt đầu luyện tập hoặc mở rộng ngân hàng</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          ${SECTIONS.map(sec => {
+            const st = getSectionStats(sec.id);
+            const bankPct = Math.min(100, Math.round((st.total / TARGET_PER_SECTION) * 100));
+            return `
+              <div class="bg-white border border-borderWarm rounded-2xl p-5 shadow-soft hover:shadow-card hover:border-sage/50 transition-all flex flex-col justify-between">
+                <div>
+                  <div class="flex items-start justify-between gap-2 mb-2">
+                    <span class="px-2.5 py-0.5 rounded-lg bg-sageLight text-sage text-xs font-semibold">Phần ${sec.order} · ${sec.units}</span>
+                    <span class="text-xs font-medium text-terracotta bg-terracottaLight px-2 py-0.5 rounded-lg">Đề thi: ${sec.examCount} câu (${sec.examPercent})</span>
+                  </div>
+                  <h3 class="font-editorial text-lg font-bold text-ink leading-snug mt-2">${sec.name}</h3>
+                  <p class="text-xs text-inkMuted mt-1.5 leading-relaxed line-clamp-2">${sec.desc}</p>
+                </div>
+
+                <div class="mt-4 pt-3.5 border-t border-borderWarm/70">
+                  <!-- Bank Progress -->
+                  <div class="flex items-center justify-between text-xs mb-1.5">
+                    <span class="text-inkMuted">Ngân hàng hiện có</span>
+                    <span class="font-semibold text-ink">${st.total} / ${TARGET_PER_SECTION} câu</span>
+                  </div>
+                  <div class="w-full h-1.5 bg-paper rounded-full overflow-hidden mb-3">
+                    <div class="h-full bg-sage rounded-full transition-all" style="width: ${bankPct}%"></div>
+                  </div>
+
+                  <div class="flex items-center justify-between text-xs text-inkMuted mb-3.5">
+                    <span>Đã làm: <strong class="text-ink">${st.answered}/${st.total}</strong></span>
+                    <span>Đúng: <strong class="text-correct">${st.accuracy}%</strong></span>
+                  </div>
+
+                  <button onclick="navigate('practice', '${sec.id}')" class="w-full py-2 px-4 rounded-xl bg-paper hover:bg-sage hover:text-white border border-borderWarm hover:border-sage text-ink text-sm font-medium transition-colors">
+                    Vào luyện tập →
+                  </button>
+                </div>
+              </div>
+            `;
+          }).join('')}
+        </div>
+      `;
+    }
+
+    function toggleMatrix() {
+      appState.showMatrix = !appState.showMatrix;
+      render();
+    }
+
+    function renderMatrixTable() {
+      return `
+        <section class="bg-white border border-borderWarm rounded-2xl p-5 sm:p-6 shadow-soft mb-6 overflow-x-auto">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="font-editorial text-lg font-bold text-ink">Ma trận đề thi Học kỳ 1 — Tiếng Anh 12 (Global Success)</h3>
+            <button onclick="toggleMatrix()" class="text-xs text-inkMuted hover:text-ink underline">Đóng lại</button>
+          </div>
+          <table class="w-full text-xs sm:text-sm border-collapse min-w-[640px]">
+            <thead>
+              <tr class="bg-sage text-white text-left">
+                <th class="p-2.5 rounded-tl-xl">TT</th>
+                <th class="p-2.5">Nội dung kiến thức</th>
+                <th class="p-2.5">Đơn vị kiến thức</th>
+                <th class="p-2.5 text-center">NB</th>
+                <th class="p-2.5 text-center">TH</th>
+                <th class="p-2.5 text-center">VD</th>
+                <th class="p-2.5 text-center">Tổng</th>
+                <th class="p-2.5 text-center rounded-tr-xl">Tỉ lệ</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-borderWarm">
+              ${SECTIONS.map(s => `
+                <tr class="hover:bg-paper/60">
+                  <td class="p-2.5 font-semibold text-sage">${s.order}</td>
+                  <td class="p-2.5 font-medium text-ink">${s.name}</td>
+                  <td class="p-2.5 text-inkMuted">${s.desc}</td>
+                  <td class="p-2.5 text-center">${s.matrixBreakdown.NB || '—'}</td>
+                  <td class="p-2.5 text-center">${s.matrixBreakdown.TH || '—'}</td>
+                  <td class="p-2.5 text-center">${s.matrixBreakdown.VD || '—'}</td>
+                  <td class="p-2.5 text-center font-semibold">${s.examCount}</td>
+                  <td class="p-2.5 text-center">${s.examPercent}</td>
+                </tr>
+              `).join('')}
+              <tr class="bg-paper font-bold text-ink">
+                <td colspan="3" class="p-2.5 rounded-bl-xl">Tổng số câu / Tổng điểm (10 điểm)</td>
+                <td class="p-2.5 text-center">16</td>
+                <td class="p-2.5 text-center">12</td>
+                <td class="p-2.5 text-center">12</td>
+                <td class="p-2.5 text-center text-sage">40</td>
+                <td class="p-2.5 text-center rounded-br-xl">100%</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+      `;
+    }
+
+    // =========================================================================
+    // 7. VIEW 2: PRACTICE MODE (LUYỆN TẬP THEO PHẦN + TRỢ GIẢNG AI)
+    // =========================================================================
+    function getFilteredPracticeQuestions() {
+      let list = getSectionQuestions(appState.practiceSectionId);
+      if (appState.practiceSectionId === 'p1' && appState.practiceUnitFilter !== 'all') {
+        list = list.filter(q => String(q.unit) === String(appState.practiceUnitFilter));
+      }
+      if (appState.practiceLevelFilter !== 'all') {
+        list = list.filter(q => q.level === appState.practiceLevelFilter);
+      }
+      if (appState.practiceStatusFilter === 'unanswered') {
+        list = list.filter(q => !userProgress.answers[q.id]);
+      } else if (appState.practiceStatusFilter === 'wrong') {
+        list = list.filter(q => userProgress.answers[q.id] && !userProgress.answers[q.id].correct);
+      } else if (appState.practiceStatusFilter === 'bookmarked') {
+        list = list.filter(q => userProgress.bookmarks.includes(q.id));
+      }
+      return list;
+    }
+
+    function renderPractice() {
+      const sec = SECTIONS.find(s => s.id === appState.practiceSectionId);
+      const allQs = getSectionQuestions(sec.id);
+      const filteredQs = getFilteredPracticeQuestions();
+      if (appState.practiceIndex >= filteredQs.length) appState.practiceIndex = Math.max(0, filteredQs.length - 1);
+      const currentQ = filteredQs[appState.practiceIndex];
+      const bankPct = Math.min(100, Math.round((allQs.length / TARGET_PER_SECTION) * 100));
+
+      return `
+        <!-- Section Switcher Strip -->
+        <div class="flex items-center gap-2 overflow-x-auto pb-3 mb-4">
+          ${SECTIONS.map(s => `
+            <button onclick="setPracticeSection('${s.id}'); render();" class="shrink-0 px-3.5 py-2 rounded-xl text-xs font-medium border transition-colors ${s.id === sec.id ? 'bg-sage text-white border-sage shadow-soft' : 'bg-white text-inkMuted border-borderWarm hover:border-sage hover:text-ink'}">
+              P${s.order}: ${s.shortName}
+            </button>
+          `).join('')}
+        </div>
+
+        <!-- Section Header & AI Expansion Bar -->
+        <div class="bg-white border border-borderWarm rounded-2xl p-5 shadow-soft mb-5">
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+            <div>
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="px-2.5 py-0.5 rounded-lg bg-sageLight text-sage text-xs font-semibold">Phần ${sec.order} · ${sec.units}</span>
+                <span class="text-xs text-inkMuted">Ma trận: ${sec.examCount} câu (${sec.examPercent})</span>
+              </div>
+              <h2 class="font-editorial text-xl sm:text-2xl font-bold text-ink mt-1.5">${sec.name}</h2>
+              <p class="text-xs sm:text-sm text-inkMuted mt-1">💡 <strong>Mẹo thầy cô:</strong> ${sec.teacherTip}</p>
+            </div>
+
+            <!-- AI Bank Expansion Widget -->
+            <div class="bg-paper border border-borderWarm rounded-xl p-3.5 lg:min-w-[330px]">
+              <div class="flex items-center justify-between text-xs mb-1.5">
+                <span class="font-medium text-ink">Ngân hàng hiện có</span>
+                <span class="font-bold text-sage">${allQs.length} / ${TARGET_PER_SECTION} câu</span>
+              </div>
+              <div class="w-full h-2 bg-white border border-borderWarm rounded-full overflow-hidden mb-3">
+                <div class="h-full bg-sage transition-all duration-500" style="width: ${bankPct}%"></div>
+              </div>
+              ${appState.aiGenerating ? `
+                <div class="flex items-center justify-between gap-2">
+                  <div class="flex items-center gap-2 text-xs text-sage font-medium">
+                    <span class="inline-block w-3.5 h-3.5 border-2 border-sage border-t-transparent rounded-full animate-spin"></span>
+                    <span>${appState.aiStatusText || 'Trợ giảng AI đang soạn câu hỏi...'}</span>
+                  </div>
+                  <button onclick="stopAIGeneration()" class="px-2.5 py-1 rounded-lg bg-wrongBg text-wrong text-xs font-semibold hover:bg-wrong hover:text-white">Dừng</button>
+                </div>
+              ` : (allQs.length >= TARGET_PER_SECTION ? `
+                <div class="text-xs text-correct font-semibold flex items-center gap-1.5">
+                  ✓ Đã đạt mục tiêu 100 câu cho phần này!
+                </div>
+              ` : `
+                <div class="flex flex-wrap gap-2">
+                  <button onclick="generateMoreWithAI('${sec.id}', false)" class="flex-1 py-1.5 px-3 rounded-lg bg-sage hover:bg-sageDark text-white text-xs font-medium transition-colors">
+                    ${sec.type === 'reading' ? '+ Soạn 1 bài đọc (5 câu)' : '+ Soạn thêm 10 câu'}
+                  </button>
+                  <button onclick="generateMoreWithAI('${sec.id}', true)" class="py-1.5 px-3 rounded-lg bg-white border border-borderWarm hover:border-terracotta text-terracotta text-xs font-medium transition-colors" title="Tự động gọi từng đợt cho đến khi đủ 100 câu">
+                    Soạn đủ 100 câu
+                  </button>
+                </div>
+              `)}
+            </div>
+          </div>
+
+          <!-- Filters & Mode Bar -->
+          <div class="flex flex-wrap items-center justify-between gap-3 mt-4 pt-4 border-t border-borderWarm/70">
+            <div class="flex flex-wrap items-center gap-2">
+              ${sec.hasUnits ? `
+                <select onchange="appState.practiceUnitFilter = this.value; appState.practiceIndex = 0; render();" class="px-3 py-1.5 rounded-xl bg-paper border border-borderWarm text-xs font-medium text-ink">
+                  <option value="all" ${appState.practiceUnitFilter === 'all' ? 'selected' : ''}>Tất cả 5 Units</option>
+                  ${[1,2,3,4,5].map(u => `<option value="${u}" ${appState.practiceUnitFilter === String(u) ? 'selected' : ''}>Unit ${u}</option>`).join('')}
+                </select>
+              ` : ''}
+
+              <select onchange="appState.practiceLevelFilter = this.value; appState.practiceIndex = 0; render();" class="px-3 py-1.5 rounded-xl bg-paper border border-borderWarm text-xs font-medium text-ink">
+                <option value="all" ${appState.practiceLevelFilter === 'all' ? 'selected' : ''}>Mức độ: Tất cả</option>
+                <option value="NB" ${appState.practiceLevelFilter === 'NB' ? 'selected' : ''}>Nhận biết (NB)</option>
+                <option value="TH" ${appState.practiceLevelFilter === 'TH' ? 'selected' : ''}>Thông hiểu (TH)</option>
+                <option value="VD" ${appState.practiceLevelFilter === 'VD' ? 'selected' : ''}>Vận dụng (VD)</option>
+              </select>
+
+              <select onchange="appState.practiceStatusFilter = this.value; appState.practiceIndex = 0; render();" class="px-3 py-1.5 rounded-xl bg-paper border border-borderWarm text-xs font-medium text-ink">
+                <option value="all" ${appState.practiceStatusFilter === 'all' ? 'selected' : ''}>Trạng thái: Tất cả (${allQs.length})</option>
+                <option value="unanswered" ${appState.practiceStatusFilter === 'unanswered' ? 'selected' : ''}>Chưa làm</option>
+                <option value="wrong" ${appState.practiceStatusFilter === 'wrong' ? 'selected' : ''}>Đã làm sai</option>
+                <option value="bookmarked" ${appState.practiceStatusFilter === 'bookmarked' ? 'selected' : ''}>Đã đánh dấu ★</option>
+              </select>
+            </div>
+
+            <!-- Practice Mode Toggle -->
+            <div class="flex items-center bg-paper border border-borderWarm rounded-xl p-0.5 text-xs">
+              <button onclick="switchPracticeMode('instant')" class="px-3 py-1 rounded-lg font-medium transition-colors ${appState.practiceMode === 'instant' ? 'bg-white text-sage shadow-soft' : 'text-inkMuted'}">
+                Xem giải thích ngay
+              </button>
+              <button onclick="switchPracticeMode('batch')" class="px-3 py-1 rounded-lg font-medium transition-colors ${appState.practiceMode === 'batch' ? 'bg-white text-sage shadow-soft' : 'text-inkMuted'}">
+                Làm cả lượt rồi chấm
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Question Workspace -->
+        ${filteredQs.length === 0 ? `
+          <div class="bg-white border border-borderWarm rounded-2xl p-10 text-center shadow-soft">
+            <p class="font-editorial text-lg text-ink">Không có câu hỏi nào khớp với bộ lọc hiện tại.</p>
+            <button onclick="appState.practiceUnitFilter='all'; appState.practiceLevelFilter='all'; appState.practiceStatusFilter='all'; render();" class="mt-3 px-4 py-2 rounded-xl bg-sage text-white text-sm font-medium">Xem tất cả câu hỏi</button>
+          </div>
+        ` : renderPracticeWorkspace(sec, filteredQs, currentQ)}
+      `;
+    }
+
+    function switchPracticeMode(mode) {
+      appState.practiceMode = mode;
+      appState.practiceBatchAnswers = {};
+      appState.practiceBatchSubmitted = false;
+      render();
+    }
+
+    function renderPracticeWorkspace(sec, filteredQs, q) {
+      const isReading = sec.type === 'reading';
+      const isBookmarked = userProgress.bookmarks.includes(q.id);
+      const levelBadge = q.level === 'VD'
+        ? 'bg-terracottaLight text-terracotta border-terracotta/20'
+        : (q.level === 'TH' ? 'bg-amber-50 text-amber-800 border-amber-200' : 'bg-sageLight text-sage border-sage/20');
+      const levelLabel = q.level === 'VD' ? 'Vận dụng (VD)' : (q.level === 'TH' ? 'Thông hiểu (TH)' : 'Nhận biết (NB)');
+
+      // Determine selected & revealed state
+      let selected = null;
+      let isRevealed = false;
+      if (appState.practiceMode === 'instant') {
+        const rec = userProgress.answers[q.id];
+        if (rec) {
+          selected = rec.selected;
+          isRevealed = true;
+        }
+      } else {
+        selected = appState.practiceBatchAnswers[q.id] !== undefined ? appState.practiceBatchAnswers[q.id] : null;
+        isRevealed = appState.practiceBatchSubmitted;
+      }
+
+      const questionCardHTML = `
+        <div class="bg-white border border-borderWarm rounded-2xl p-5 sm:p-6 shadow-card">
+          <!-- Top Meta -->
+          <div class="flex items-center justify-between gap-2 pb-3.5 border-b border-borderWarm/70">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="font-editorial font-bold text-base text-sage">Câu ${appState.practiceIndex + 1} / ${filteredQs.length}</span>
+              <span class="px-2.5 py-0.5 rounded-lg border text-xs font-semibold ${levelBadge}">${levelLabel}</span>
+              ${q.unit ? `<span class="px-2.5 py-0.5 rounded-lg bg-paper border border-borderWarm text-xs text-inkMuted">Unit ${q.unit}</span>` : ''}
+            </div>
+            <button onclick="toggleBookmark('${q.id}')" class="flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium border transition-colors ${isBookmarked ? 'bg-amber-50 border-amber-300 text-amber-700' : 'bg-paper border-borderWarm text-inkMuted hover:text-ink'}" title="Đánh dấu câu hay/khó">
+              <span>${isBookmarked ? '★ Đã lưu' : '☆ Đánh dấu'}</span>
+            </button>
+          </div>
+
+          <!-- Question Text -->
+          <div class="mt-4 text-base sm:text-[1.05rem] text-ink leading-relaxed whitespace-pre-line font-medium phonetic-text">${q.question}</div>
+
+          <!-- Options A/B/C/D -->
+          <div class="space-y-2.5 mt-5">
+            ${q.options.map((opt, idx) => {
+              const letter = ['A', 'B', 'C', 'D'][idx];
+              let cls = 'bg-paper/60 border-borderWarm hover:border-sage hover:bg-sageLight/40 text-ink';
+              let badgeCls = 'bg-white border-borderWarm text-inkMuted';
+              if (isRevealed) {
+                if (idx === q.answer) {
+                  cls = 'bg-correctBg border-correct text-correct font-medium';
+                  badgeCls = 'bg-correct border-correct text-white';
+                } else if (selected === idx && idx !== q.answer) {
+                  cls = 'bg-wrongBg border-wrong text-wrong';
+                  badgeCls = 'bg-wrong border-wrong text-white';
+                } else {
+                  cls = 'bg-paper/30 border-borderWarm/60 text-inkMuted opacity-75';
+                }
+              } else if (selected === idx) {
+                cls = 'bg-sageLight border-sage text-sage font-medium';
+                badgeCls = 'bg-sage border-sage text-white';
+              }
+
+              return `
+                <button onclick="selectPracticeOption('${q.id}', ${idx})" ${isRevealed && appState.practiceMode === 'instant' ? '' : ''} class="w-full text-left p-3.5 rounded-xl border transition-all flex items-start gap-3 ${cls}">
+                  <span class="w-7 h-7 rounded-lg border flex items-center justify-center text-xs font-bold shrink-0 mt-0.5 ${badgeCls}">${letter}</span>
+                  <span class="text-sm sm:text-base leading-relaxed phonetic-text">${opt}</span>
+                </button>
+              `;
+            }).join('')}
+          </div>
+
+          <!-- Explanation Box -->
+          ${isRevealed ? `
+            <div class="mt-5 p-4 rounded-xl border ${selected === q.answer ? 'bg-correctBg/70 border-correct/30' : 'bg-paper border-borderWarm'}">
+              <div class="flex items-center gap-2 text-sm font-bold ${selected === q.answer ? 'text-correct' : 'text-ink'}">
+                <span>${selected === q.answer ? '✓ Chính xác!' : `Đáp án đúng: ${['A','B','C','D'][q.answer]}`}</span>
+              </div>
+              <p class="text-sm text-ink mt-1.5 leading-relaxed"><strong>Giải thích:</strong> ${q.explanation}</p>
+              ${q.teacherNote ? `
+                <div class="mt-2.5 pt-2.5 border-t border-borderWarm/70 text-xs sm:text-sm text-sage flex items-start gap-2">
+                  <span class="font-bold shrink-0">Lưu ý từ giáo viên:</span>
+                  <span>${q.teacherNote}</span>
+                </div>
+              ` : ''}
+            </div>
+          ` : ''}
+
+          <!-- Bottom Navigation -->
+          <div class="flex items-center justify-between gap-3 mt-6 pt-4 border-t border-borderWarm/70">
+            <button onclick="movePractice(-1)" ${appState.practiceIndex === 0 ? 'disabled' : ''} class="px-4 py-2 rounded-xl border border-borderWarm bg-paper hover:bg-borderWarm/40 disabled:opacity-40 text-sm font-medium text-ink transition-colors">
+              ← Câu trước
+            </button>
+
+            ${appState.practiceMode === 'batch' && !appState.practiceBatchSubmitted ? `
+              <button onclick="submitPracticeBatch()" class="px-5 py-2 rounded-xl bg-terracotta hover:opacity-90 text-white text-sm font-medium shadow-soft transition-opacity">
+                Chấm bài lượt này (${Object.keys(appState.practiceBatchAnswers).length}/${filteredQs.length})
+              </button>
+            ` : (appState.practiceMode === 'batch' && appState.practiceBatchSubmitted ? `
+              <button onclick="switchPracticeMode('batch')" class="px-4 py-2 rounded-xl bg-sageLight text-sage text-sm font-medium">Làm lại lượt mới</button>
+            ` : '')}
+
+            <button onclick="movePractice(1)" ${appState.practiceIndex >= filteredQs.length - 1 ? 'disabled' : ''} class="px-4 py-2 rounded-xl bg-sage hover:bg-sageDark disabled:opacity-40 text-white text-sm font-medium transition-colors">
+              Câu tiếp theo →
+            </button>
+          </div>
+        </div>
+      `;
+
+      // Question Navigator Palette
+      const paletteHTML = `
+        <div class="bg-white border border-borderWarm rounded-2xl p-4 shadow-soft mt-5">
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-xs font-semibold text-ink">Bảng điều hướng (${filteredQs.length} câu)</span>
+            <span class="text-[11px] text-inkMuted">Xanh: Đúng · Đỏ: Sai · Viền đậm: Đang xem</span>
+          </div>
+          <div class="flex flex-wrap gap-1.5">
+            ${filteredQs.map((item, idx) => {
+              let btnCls = 'bg-paper text-inkMuted border-borderWarm hover:border-sage';
+              if (appState.practiceMode === 'instant') {
+                const rec = userProgress.answers[item.id];
+                if (rec) btnCls = rec.correct ? 'bg-correctBg text-correct border-correct/40 font-semibold' : 'bg-wrongBg text-wrong border-wrong/40 font-semibold';
+              } else {
+                const ans = appState.practiceBatchAnswers[item.id];
+                if (appState.practiceBatchSubmitted) {
+                  if (ans === item.answer) btnCls = 'bg-correctBg text-correct border-correct/40 font-semibold';
+                  else if (ans !== undefined) btnCls = 'bg-wrongBg text-wrong border-wrong/40 font-semibold';
+                } else if (ans !== undefined) {
+                  btnCls = 'bg-sageLight text-sage border-sage/40 font-semibold';
+                }
+              }
+              if (idx === appState.practiceIndex) btnCls += ' ring-2 ring-sage ring-offset-1';
+              return `<button onclick="appState.practiceIndex=${idx}; render();" class="w-8 h-8 rounded-lg border text-xs transition-all ${btnCls}">${idx + 1}</button>`;
+            }).join('')}
+          </div>
+        </div>
+      `;
+
+      if (isReading) {
+        return `
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+            <!-- Left Column: Passage -->
+            <div class="lg:col-span-6 bg-white border border-borderWarm rounded-2xl p-5 sm:p-6 shadow-card lg:sticky lg:top-20 max-h-[75vh] overflow-y-auto">
+              <div class="text-xs font-semibold text-terracotta uppercase tracking-wide">${q.passageTopic || sec.units}</div>
+              <h3 class="font-editorial text-lg sm:text-xl font-bold text-ink mt-1 mb-4">${q.passageTitle}</h3>
+              <div class="text-sm sm:text-base text-ink leading-8 whitespace-pre-line font-normal">${q.passageText}</div>
+            </div>
+            <!-- Right Column: Question + Palette -->
+            <div class="lg:col-span-6">
+              ${questionCardHTML}
+              ${paletteHTML}
+            </div>
+          </div>
+        `;
+      }
+
+      return `
+        <div class="max-w-4xl mx-auto">
+          ${questionCardHTML}
+          ${paletteHTML}
+        </div>
+      `;
+    }
+
+    function selectPracticeOption(qId, optIdx) {
+      const filteredQs = getFilteredPracticeQuestions();
+      const q = filteredQs.find(x => x.id === qId);
+      if (!q) return;
+
+      if (appState.practiceMode === 'instant') {
+        userProgress.answers[qId] = { selected: optIdx, correct: optIdx === q.answer };
+        saveProgress();
+      } else {
+        if (appState.practiceBatchSubmitted) return;
+        appState.practiceBatchAnswers[qId] = optIdx;
+      }
+      render();
+    }
+
+    function submitPracticeBatch() {
+      const filteredQs = getFilteredPracticeQuestions();
+      let correctCount = 0;
+      filteredQs.forEach(q => {
+        const sel = appState.practiceBatchAnswers[q.id];
+        if (sel !== undefined) {
+          const isRight = sel === q.answer;
+          if (isRight) correctCount++;
+          userProgress.answers[q.id] = { selected: sel, correct: isRight };
+        }
+      });
+      saveProgress();
+      appState.practiceBatchSubmitted = true;
+      showToast(`Đã chấm xong! Bạn đúng ${correctCount}/${filteredQs.length} câu.`, 'success');
+      render();
+    }
+
+    function movePractice(delta) {
+      const filteredQs = getFilteredPracticeQuestions();
+      const next = appState.practiceIndex + delta;
+      if (next >= 0 && next < filteredQs.length) {
+        appState.practiceIndex = next;
+        render();
+      }
+    }
+
+    function toggleBookmark(qId) {
+      const idx = userProgress.bookmarks.indexOf(qId);
+      if (idx >= 0) {
+        userProgress.bookmarks.splice(idx, 1);
+        showToast('Đã bỏ đánh dấu câu hỏi.');
+      } else {
+        userProgress.bookmarks.push(qId);
+        showToast('Đã lưu vào danh sách câu đánh dấu ★', 'success');
+      }
+      saveProgress();
+      render();
+    }
+
+    // =========================================================================
+    // 8. GEMINI API INTEGRATION: EXPAND BANK UP TO 100 QUESTIONS / SECTION
+    // =========================================================================
+    async function callGeminiWithBackoff(payload, maxRetries = 3) {
+      const apiKey = ""; // Provided automatically in runtime
+      const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`;
+      let delay = 1000;
+      for (let attempt = 0; attempt <= maxRetries; attempt++) {
+        try {
+          const res = await fetch(apiUrl, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+          });
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          const data = await res.json();
+          const text = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+          if (!text) throw new Error('Empty response');
+          return JSON.parse(text);
+        } catch (err) {
+          if (attempt === maxRetries) throw err;
+          await new Promise(r => setTimeout(r, delay));
+          delay *= 2;
+        }
+      }
+    }
+
+    function stopAIGeneration() {
+      appState.aiStopRequested = true;
+      appState.aiStatusText = 'Đang dừng sau đợt hiện tại...';
+      render();
+    }
+
+    async function generateMoreWithAI(sectionId, autoTo100 = false) {
+      if (appState.aiGenerating) return;
+      const sec = SECTIONS.find(s => s.id === sectionId);
+      if (!sec) return;
+
+      appState.aiGenerating = true;
+      appState.aiStopRequested = false;
+
+      try {
+        do {
+          const currentQs = getSectionQuestions(sectionId);
+          if (currentQs.length >= TARGET_PER_SECTION || appState.aiStopRequested) break;
+
+          const remaining = TARGET_PER_SECTION - currentQs.length;
+          const batchSize = sec.type === 'reading' ? 5 : Math.min(10, remaining);
+          appState.aiStatusText = `Đang soạn ${batchSize} câu mới (${currentQs.length}/${TARGET_PER_SECTION})...`;
+          render();
+
+          const existingSamples = currentQs.slice(-12).map(q => q.question.slice(0, 70)).join(' | ');
+
+          if (sec.type === 'reading') {
+            const payload = {
+              contents: [{
+                parts: [{
+                  text: `Bạn là giáo viên Tiếng Anh lớp 12 chương trình mới (Global Success, Việt Nam).
+Hãy soạn 1 bài đọc hiểu HOÀN TOÀN MỚI (khoảng 220-260 từ) thuộc chủ đề "${sec.desc}" kèm đúng 5 câu hỏi trắc nghiệm 4 đáp án A/B/C/D theo mức độ nhận thức (2 câu NB, 1 câu TH, 2 câu VD).
+KHÔNG trùng lặp với các câu đã có: ${existingSamples}.
+Giải thích tiếng Việt ngắn gọn, tự nhiên, kèm 1 câu "teacherNote" (lưu ý từ giáo viên).`
+                }]
+              }],
+              generationConfig: {
+                responseMimeType: 'application/json',
+                responseSchema: {
+                  type: 'OBJECT',
+                  properties: {
+                    title: { type: 'STRING' },
+                    topic: { type: 'STRING' },
+                    passage: { type: 'STRING' },
+                    questions: {
+                      type: 'ARRAY',
+                      items: {
+                        type: 'OBJECT',
+                        properties: {
+                          level: { type: 'STRING' },
+                          question: { type: 'STRING' },
+                          options: { type: 'ARRAY', items: { type: 'STRING' } },
+                          answer: { type: 'INTEGER' },
+                          explanation: { type: 'STRING' },
+                          teacherNote: { type: 'STRING' }
+                        },
+                        required: ['level', 'question', 'options', 'answer', 'explanation', 'teacherNote']
+                      }
+                    }
+                  },
+                  required: ['title', 'topic', 'passage', 'questions']
+                }
+              }
+            };
+
+            const newPassage = await callGeminiWithBackoff(payload);
+            const pCount = questionBank[sectionId].length + 1;
+            const pId = `${sectionId}_ai_p${Date.now()}`;
+            const formattedPassage = {
+              passageId: pId,
+              title: `Passage ${pCount}: ${newPassage.title}`,
+              topic: newPassage.topic || sec.units,
+              passage: newPassage.passage,
+              questions: (newPassage.questions || []).slice(0, 5).map((q, idx) => ({
+                id: `${pId}_q${idx + 1}`,
+                level: ['NB', 'TH', 'VD'].includes(q.level) ? q.level : 'TH',
+                question: q.question,
+                options: q.options.slice(0, 4),
+                answer: Math.max(0, Math.min(3, Number(q.answer) || 0)),
+                explanation: q.explanation,
+                teacherNote: q.teacherNote || ''
+              }))
+            };
+            questionBank[sectionId].push(formattedPassage);
+            saveBank();
+            showToast(`Đã thêm 1 bài đọc mới (${formattedPassage.questions.length} câu) vào ${sec.shortName}!`, 'success');
+          } else {
+            const extraRule = sectionId === 'p1'
+              ? 'Trải đều 5 Units (trường unit từ 1 đến 5): U1 Past simple/continuous & Life stories; U2 Articles & Multicultural world; U3 Verbs with prepositions / which & Green living; U4 Present perfect / Double comparatives & Urbanisation; U5 Simple/Compound/Complex sentences & World of work.'
+              : (sectionId === 'p2'
+                ? 'Dùng thẻ <u>...</u> đánh dấu phần gạch chân trong 4 đáp án (ví dụ: kn<u>ow</u>) để kiểm tra nguyên âm đôi /eɪ/, /əʊ/, /ɔɪ/, /aɪ/, /aʊ/, /ɪə/, /eə/, /ʊə/.'
+                : `Bám sát nội dung: ${sec.desc}.`);
+
+            const payload = {
+              contents: [{
+                parts: [{
+                  text: `Bạn là giáo viên Tiếng Anh lớp 12 (Global Success, Việt Nam).
+Hãy soạn đúng ${batchSize} câu hỏi trắc nghiệm 4 đáp án A/B/C/D HOÀN TOÀN MỚI cho "${sec.name}" (${sec.units}).
+${extraRule}
+Phân bố mức độ nhận thức hợp lý gồm NB, TH, VD.
+KHÔNG trùng lặp với các câu đã có: ${existingSamples}.
+Mỗi câu có lời giải thích tiếng Việt rõ ràng và 1 lời khuyên ngắn "teacherNote".`
+                }]
+              }],
+              generationConfig: {
+                responseMimeType: 'application/json',
+                responseSchema: {
+                  type: 'ARRAY',
+                  items: {
+                    type: 'OBJECT',
+                    properties: {
+                      unit: { type: 'INTEGER' },
+                      level: { type: 'STRING' },
+                      question: { type: 'STRING' },
+                      options: { type: 'ARRAY', items: { type: 'STRING' } },
+                      answer: { type: 'INTEGER' },
+                      explanation: { type: 'STRING' },
+                      teacherNote: { type: 'STRING' }
+                    },
+                    required: ['level', 'question', 'options', 'answer', 'explanation', 'teacherNote']
+                  }
+                }
+              }
+            };
+
+            const newItems = await callGeminiWithBackoff(payload);
+            const existingSet = new Set(questionBank[sectionId].map(q => q.question.trim().toLowerCase()));
+            let added = 0;
+            (newItems || []).forEach((item, idx) => {
+              if (!item.question || !Array.isArray(item.options) || item.options.length < 4) return;
+              if (existingSet.has(item.question.trim().toLowerCase())) return;
+              existingSet.add(item.question.trim().toLowerCase());
+              const obj = {
+                id: `${sectionId}_ai_${Date.now()}_${idx}`,
+                level: ['NB', 'TH', 'VD'].includes(item.level) ? item.level : 'TH',
+                question: item.question,
+                options: item.options.slice(0, 4),
+                answer: Math.max(0, Math.min(3, Number(item.answer) || 0)),
+                explanation: item.explanation,
+                teacherNote: item.teacherNote || ''
+              };
+              if (sectionId === 'p1') obj.unit = Math.max(1, Math.min(5, Number(item.unit) || ((idx % 5) + 1)));
+              questionBank[sectionId].push(obj);
+              added++;
+            });
+            saveBank();
+            showToast(`Đã soạn thêm ${added} câu mới vào ${sec.shortName}!`, 'success');
+          }
+
+          render();
+          if (!autoTo100) break;
+          await new Promise(r => setTimeout(r, 600));
+        } while (autoTo100 && !appState.aiStopRequested && getSectionQuestions(sectionId).length < TARGET_PER_SECTION);
+      } catch (err) {
+        showToast('Không thể kết nối Trợ giảng AI lúc này. Vui lòng thử lại sau giây lát.', 'error');
+      } finally {
+        appState.aiGenerating = false;
+        appState.aiStopRequested = false;
+        appState.aiStatusText = '';
+        render();
+      }
+    }
+
+    // =========================================================================
+    // 9. VIEW 3: MOCK EXAM (THI THỬ CHUẨN MA TRẬN 40 CÂU — 60 PHÚT — 10 ĐIỂM)
+    // =========================================================================
+    function shuffleArray(arr) {
+      const a = [...arr];
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    function buildMatrixMockExam() {
+      const exam = [];
+      // Part 1: 16 questions (U1:4, U2:3, U3:3, U4:3, U5:3)
+      const p1All = questionBank.p1 || [];
+      const quotas = { 1: 4, 2: 3, 3: 3, 4: 3, 5: 3 };
+      [1, 2, 3, 4, 5].forEach(u => {
+        const pool = shuffleArray(p1All.filter(q => q.unit === u));
+        pool.slice(0, quotas[u]).forEach(q => exam.push({ ...q, sectionId: 'p1', sectionName: 'Phần 1: Từ vựng – Ngữ pháp' }));
+      });
+
+      // Helper for standard sections
+      const pickStandard = (secId, count, label) => {
+        const pool = shuffleArray(questionBank[secId] || []);
+        pool.slice(0, count).forEach(q => exam.push({ ...q, sectionId: secId, sectionName: label }));
+      };
+
+      // Helper for reading sections (1 passage = 5 questions)
+      const pickReading = (secId, label) => {
+        const passages = shuffleArray(questionBank[secId] || []);
+        if (passages.length > 0) {
+          const p = passages[0];
+          p.questions.slice(0, 5).forEach(q => {
+            exam.push({
+              ...q,
+              sectionId: secId,
+              sectionName: label,
+              passageTitle: p.title,
+              passageText: p.passage
+            });
+          });
+        }
+      };
+
+      pickStandard('p2', 2, 'Phần 2: Ngữ âm (U1–3)');
+      pickStandard('p3', 2, 'Phần 3: Giao tiếp (U1–3)');
+      pickReading('p4', 'Phần 4: Đọc hiểu (U1–3)');
+      pickStandard('p5', 3, 'Phần 5: Viết (U1–3)');
+      pickStandard('p6', 2, 'Phần 6: Ngữ âm (U4–5)');
+      pickStandard('p7', 2, 'Phần 7: Giao tiếp (U4–5)');
+      pickReading('p8', 'Phần 8: Đọc hiểu (U4–5)');
+      pickStandard('p9', 3, 'Phần 9: Viết (U4–5)');
+
+      return exam;
+    }
+
+    function startMockExam() {
+      if (appState.mockTimerInterval) clearInterval(appState.mockTimerInterval);
+      appState.mockQuestions = buildMatrixMockExam();
+      appState.mockAnswers = {};
+      appState.mockCurrentIdx = 0;
+      appState.mockTimeLeft = 60 * 60;
+      appState.mockActive = true;
+      appState.mockSubmitted = false;
+
+      appState.mockTimerInterval = setInterval(() => {
+        if (!appState.mockActive || appState.mockSubmitted) {
+          clearInterval(appState.mockTimerInterval);
+          return;
+        }
+        appState.mockTimeLeft--;
+        const el = document.getElementById('mock-timer-display');
+        if (el) el.textContent = formatTime(appState.mockTimeLeft);
+        if (appState.mockTimeLeft <= 0) {
+          clearInterval(appState.mockTimerInterval);
+          finishMockExam();
+          showToast('Đã hết 60 phút! Hệ thống đã tự động nộp bài.', 'warn');
+        }
+      }, 1000);
+
+      render();
+    }
+
+    function formatTime(sec) {
+      const m = Math.floor(sec / 60);
+      const s = sec % 60;
+      return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+    }
+
+    function requestFinishMockExam() {
+      const answeredCount = Object.keys(appState.mockAnswers).length;
+      const total = appState.mockQuestions.length;
+      openConfirmModal(
+        'Nộp bài thi thử?',
+        `Bạn đã trả lời ${answeredCount}/${total} câu. Bạn có chắc chắn muốn nộp bài để chấm điểm ngay bây giờ không?`,
+        () => finishMockExam()
+      );
+    }
+
+    function finishMockExam() {
+      if (appState.mockTimerInterval) clearInterval(appState.mockTimerInterval);
+      appState.mockSubmitted = true;
+      render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function renderMockExam() {
+      if (!appState.mockActive) {
+        return `
+          <div class="max-w-3xl mx-auto bg-white border border-borderWarm rounded-2xl p-6 sm:p-8 shadow-card">
+            <span class="px-3 py-1 rounded-full bg-sageLight text-sage text-xs font-semibold">Đề thi thử chuẩn Ma trận HK1</span>
+            <h2 class="font-editorial text-2xl sm:text-3xl font-bold text-ink mt-3">Thi thử 40 câu — 60 phút (Thang điểm 10)</h2>
+            <p class="text-sm text-inkMuted mt-2 leading-relaxed">
+              Hệ thống sẽ tự động rút ngẫu nhiên một đề thi gồm đúng <strong>40 câu hỏi</strong> từ ngân hàng hiện có, bám sát tỉ lệ từng phần trong ma trận:
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mt-5 text-xs sm:text-sm">
+              <div class="p-3 rounded-xl bg-paper border border-borderWarm"><strong>Phần 1 (16 câu):</strong> U1(4), U2(3), U3(3), U4(3), U5(3)</div>
+              <div class="p-3 rounded-xl bg-paper border border-borderWarm"><strong>Phần 2 & 6 (4 câu):</strong> Ngữ âm U1–3 (2) & U4–5 (2)</div>
+              <div class="p-3 rounded-xl bg-paper border border-borderWarm"><strong>Phần 3 & 7 (4 câu):</strong> Giao tiếp U1–3 (2) & U4–5 (2)</div>
+              <div class="p-3 rounded-xl bg-paper border border-borderWarm"><strong>Phần 4 & 8 (10 câu):</strong> 2 bài Đọc hiểu (5 câu/bài)</div>
+              <div class="p-3 rounded-xl bg-paper border border-borderWarm sm:col-span-2"><strong>Phần 5 & 9 (6 câu):</strong> Viết — Biến đổi câu & Sắp xếp câu/đoạn văn</div>
+            </div>
+            <div class="mt-6 flex flex-wrap gap-3">
+              <button onclick="startMockExam()" class="px-6 py-3 rounded-xl bg-sage hover:bg-sageDark text-white font-medium text-sm shadow-soft transition-colors">
+                Bắt đầu làm bài thi (60 phút)
+              </button>
+              <button onclick="navigate('dashboard')" class="px-5 py-3 rounded-xl bg-paper border border-borderWarm text-ink text-sm font-medium">
+                Quay lại Tổng quan
+              </button>
+            </div>
+          </div>
+        `;
+      }
+
+      if (appState.mockSubmitted) {
+        return renderMockResults();
+      }
+
+      const q = appState.mockQuestions[appState.mockCurrentIdx];
+      const answeredCount = Object.keys(appState.mockAnswers).length;
+      const selected = appState.mockAnswers[appState.mockCurrentIdx];
+
+      return `
+        <!-- Mock Top Bar -->
+        <div class="bg-white border border-borderWarm rounded-2xl p-4 shadow-soft mb-5 flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <div class="text-xs font-semibold text-sage">${q.sectionName}</div>
+            <div class="font-editorial text-lg font-bold text-ink">Câu ${appState.mockCurrentIdx + 1} / ${appState.mockQuestions.length}</div>
+          </div>
+          <div class="flex items-center gap-3">
+            <button onclick="appState.mockHideTimer = !appState.mockHideTimer; render();" class="px-3 py-1.5 rounded-xl bg-paper border border-borderWarm text-xs font-medium text-inkMuted hover:text-ink">
+              ${appState.mockHideTimer ? 'Hiện đồng hồ' : `⏱ <span id="mock-timer-display" class="font-bold text-ink">${formatTime(appState.mockTimeLeft)}</span>`}
+            </button>
+            <button onclick="requestFinishMockExam()" class="px-4 py-2 rounded-xl bg-terracotta hover:opacity-90 text-white text-xs sm:text-sm font-semibold shadow-soft">
+              Nộp bài (${answeredCount}/${appState.mockQuestions.length})
+            </button>
+          </div>
+        </div>
+
+        <!-- Question Body -->
+        <div class="${q.passageText ? 'grid grid-cols-1 lg:grid-cols-12 gap-5 items-start' : 'max-w-4xl mx-auto'}">
+          ${q.passageText ? `
+            <div class="lg:col-span-6 bg-white border border-borderWarm rounded-2xl p-5 shadow-card lg:sticky lg:top-20 max-h-[70vh] overflow-y-auto">
+              <h3 class="font-editorial text-lg font-bold text-ink mb-3">${q.passageTitle}</h3>
+              <div class="text-sm sm:text-base text-ink leading-8 whitespace-pre-line">${q.passageText}</div>
+            </div>
+          ` : ''}
+
+          <div class="${q.passageText ? 'lg:col-span-6' : ''}">
+            <div class="bg-white border border-borderWarm rounded-2xl p-5 sm:p-6 shadow-card">
+              <div class="text-base sm:text-[1.05rem] text-ink leading-relaxed whitespace-pre-line font-medium phonetic-text">${q.question}</div>
+              <div class="space-y-2.5 mt-5">
+                ${q.options.map((opt, idx) => {
+                  const letter = ['A', 'B', 'C', 'D'][idx];
+                  const isSel = selected === idx;
+                  return `
+                    <button onclick="appState.mockAnswers[${appState.mockCurrentIdx}] = ${idx}; render();" class="w-full text-left p-3.5 rounded-xl border transition-all flex items-start gap-3 ${isSel ? 'bg-sageLight border-sage text-sage font-medium' : 'bg-paper/60 border-borderWarm hover:border-sage text-ink'}">
+                      <span class="w-7 h-7 rounded-lg border flex items-center justify-center text-xs font-bold shrink-0 mt-0.5 ${isSel ? 'bg-sage border-sage text-white' : 'bg-white border-borderWarm text-inkMuted'}">${letter}</span>
+                      <span class="text-sm sm:text-base leading-relaxed phonetic-text">${opt}</span>
+                    </button>
+                  `;
+                }).join('')}
+              </div>
+
+              <div class="flex items-center justify-between mt-6 pt-4 border-t border-borderWarm/70">
+                <button onclick="appState.mockCurrentIdx = Math.max(0, appState.mockCurrentIdx - 1); render();" ${appState.mockCurrentIdx === 0 ? 'disabled' : ''} class="px-4 py-2 rounded-xl border border-borderWarm bg-paper disabled:opacity-40 text-sm font-medium">← Câu trước</button>
+                <button onclick="appState.mockCurrentIdx = Math.min(appState.mockQuestions.length - 1, appState.mockCurrentIdx + 1); render();" ${appState.mockCurrentIdx >= appState.mockQuestions.length - 1 ? 'disabled' : ''} class="px-4 py-2 rounded-xl bg-sage text-white disabled:opacity-40 text-sm font-medium">Câu tiếp theo →</button>
+              </div>
+            </div>
+
+            <!-- 40-question Navigator -->
+            <div class="bg-white border border-borderWarm rounded-2xl p-4 shadow-soft mt-4">
+              <div class="text-xs font-semibold text-ink mb-2.5">Danh sách 40 câu hỏi</div>
+              <div class="grid grid-cols-8 sm:grid-cols-10 gap-1.5">
+                ${appState.mockQuestions.map((_, idx) => {
+                  const isAns = appState.mockAnswers[idx] !== undefined;
+                  const isCur = idx === appState.mockCurrentIdx;
+                  return `<button onclick="appState.mockCurrentIdx=${idx}; render();" class="h-8 rounded-lg border text-xs font-medium ${isAns ? 'bg-sage text-white border-sage' : 'bg-paper text-inkMuted border-borderWarm'} ${isCur ? 'ring-2 ring-terracotta ring-offset-1' : ''}">${idx + 1}</button>`;
+                }).join('')}
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderMockResults() {
+      const qs = appState.mockQuestions;
+      let correct = 0;
+      const bySec = {};
+      qs.forEach((q, idx) => {
+        const isRight = appState.mockAnswers[idx] === q.answer;
+        if (isRight) correct++;
+        if (!bySec[q.sectionId]) bySec[q.sectionId] = { name: q.sectionName, total: 0, correct: 0 };
+        bySec[q.sectionId].total++;
+        if (isRight) bySec[q.sectionId].correct++;
+      });
+      const score = ((correct / qs.length) * 10).toFixed(2);
+      const weakAreas = Object.values(bySec).filter(s => (s.correct / s.total) < 0.7);
+
+      return `
+        <div class="max-w-4xl mx-auto space-y-6">
+          <!-- Score Card -->
+          <div class="bg-white border border-borderWarm rounded-2xl p-6 sm:p-8 shadow-card text-center">
+            <span class="px-3 py-1 rounded-full bg-sageLight text-sage text-xs font-semibold">Kết quả bài thi thử HK1</span>
+            <div class="font-editorial text-5xl font-bold text-sage mt-3">${score} <span class="text-xl text-inkMuted font-normal">/ 10 điểm</span></div>
+            <p class="text-sm text-inkMuted mt-2">Bạn làm đúng <strong class="text-ink">${correct} / ${qs.length}</strong> câu.</p>
+
+            <div class="mt-5 p-4 rounded-xl bg-paper border border-borderWarm text-left text-sm">
+              <div class="font-bold text-ink mb-1">Nhận xét từ giáo viên:</div>
+              ${weakAreas.length === 0
+                ? '<p class="text-correct">Rất xuất sắc! Em đã nắm vững đồng đều tất cả các phần trong ma trận đề thi HK1.</p>'
+                : `<p class="text-inkMuted">Em cần ôn kỹ hơn các mảng đạt dưới 70%: <strong class="text-terracotta">${weakAreas.map(w => w.name).join(', ')}</strong>.</p>`
+              }
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-3 mt-5">
+              <button onclick="startMockExam()" class="px-5 py-2.5 rounded-xl bg-sage hover:bg-sageDark text-white text-sm font-medium">Tạo đề thi thử mới</button>
+              <button onclick="navigate('dashboard')" class="px-5 py-2.5 rounded-xl bg-paper border border-borderWarm text-ink text-sm font-medium">Về Tổng quan</button>
+            </div>
+          </div>
+
+          <!-- Breakdown by Section -->
+          <div class="bg-white border border-borderWarm rounded-2xl p-5 shadow-soft">
+            <h3 class="font-editorial text-lg font-bold text-ink mb-3">Phân tích theo từng phần kiến thức</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+              ${Object.values(bySec).map(s => {
+                const pct = Math.round((s.correct / s.total) * 100);
+                return `
+                  <div class="p-3 rounded-xl bg-paper border border-borderWarm">
+                    <div class="text-xs font-semibold text-ink">${s.name}</div>
+                    <div class="flex items-center justify-between mt-1.5 text-xs">
+                      <span class="text-inkMuted">${s.correct}/${s.total} câu đúng</span>
+                      <span class="font-bold ${pct >= 70 ? 'text-correct' : 'text-terracotta'}">${pct}%</span>
+                    </div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </div>
+
+          <!-- Detailed Review -->
+          <div class="bg-white border border-borderWarm rounded-2xl p-5 sm:p-6 shadow-soft">
+            <h3 class="font-editorial text-lg font-bold text-ink mb-4">Xem lại chi tiết 40 câu & giải thích</h3>
+            <div class="space-y-4">
+              ${qs.map((q, idx) => {
+                const userAns = appState.mockAnswers[idx];
+                const isRight = userAns === q.answer;
+                const letters = ['A', 'B', 'C', 'D'];
+                return `
+                  <div class="p-4 rounded-xl border ${isRight ? 'border-correct/30 bg-correctBg/30' : 'border-wrong/30 bg-wrongBg/30'}">
+                    <div class="flex items-center justify-between text-xs mb-1.5">
+                      <span class="font-bold text-ink">Câu ${idx + 1} · ${q.sectionName}</span>
+                      <span class="font-semibold ${isRight ? 'text-correct' : 'text-wrong'}">${isRight ? '✓ Đúng' : (userAns === undefined ? 'Chưa làm' : '✕ Sai')}</span>
+                    </div>
+                    <p class="text-sm font-medium text-ink whitespace-pre-line phonetic-text">${q.question}</p>
+                    <div class="text-xs mt-2 space-y-1">
+                      <div>Bạn chọn: <strong>${userAns !== undefined ? letters[userAns] + '. ' + q.options[userAns] : 'Không chọn'}</strong></div>
+                      <div class="text-correct">Đáp án đúng: <strong>${letters[q.answer]}. ${q.options[q.answer]}</strong></div>
+                      <div class="text-inkMuted mt-1"><strong>Giải thích:</strong> ${q.explanation}</div>
+                    </div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 10. VIEW 4: QUICK REFERENCE HANDBOOK (SỔ TAY ÔN NHANH UNITS 1–5)
+    // =========================================================================
+    function renderHandbook() {
+      const units = [
+        {
+          u: 'Unit 1: Life stories we admire',
+          grammar: 'Past Simple (S + V2/ed) & Past Continuous (S + was/were + V-ing). Dùng While + QKTD cho hành động đang diễn ra, When + QKĐ cho hành động xen vào.',
+          pron: 'Nguyên âm đôi /eɪ/ (brave, great, create) và /əʊ/ (hero, know, show).',
+          comm: 'Expressing pleasure/happiness: "I\'m on top of the world!", "I\'m over the moon!", "That\'s fantastic! Congratulations!"'
+        },
+        {
+          u: 'Unit 2: A multicultural world',
+          grammar: 'Mạo từ (a/an/the/Ø). Dùng "the" với the US, the UK, nhạc cụ (play the piano), duy nhất. Dùng Ø với danh từ trừu tượng chung chung. Chú ý âm đọc: a university, an hour.',
+          pron: 'Nguyên âm đôi /ɔɪ/ (enjoy, voice), /aɪ/ (life, admire), /aʊ/ (now, house).',
+          comm: 'Making introductions: "I\'d like to introduce...", "Pleased to meet you", "It\'s an honour to meet you."'
+        },
+        {
+          u: 'Unit 3: Green living',
+          grammar: 'Verbs with prepositions (work on, rely on, wait for, care about, apologise for) & Mệnh đề quan hệ ", which + V (số ít)" thay thế cho cả mệnh đề đứng trước.',
+          pron: 'Nguyên âm đôi /ɪə/ (hear, idea, clear), /eə/ (care, bear, wear), /ʊə/ (tour, sure, pure).',
+          comm: 'Making predictions: "I\'m quite sure...", "I predict that...", "There\'s a good chance...", "I doubt it."'
+        },
+        {
+          u: 'Unit 4: Urbanisation',
+          grammar: 'Present Perfect (since/for, This is the first time + S + have/has V3/ed) & So sánh kép: "The + so sánh hơn + S + V, the + so sánh hơn + S + V"; "higher and higher".',
+          pron: 'Unstressed words in connected speech: các từ chức năng (a, an, the, in, of, and, for) thường đọc lướt ở dạng yếu với âm schwa /ə/.',
+          comm: 'Making complaints & responding: "I\'m sorry to say this, but...", "I\'m terribly sorry for the inconvenience."'
+        },
+        {
+          u: 'Unit 5: The world of work',
+          grammar: 'Simple, Compound & Complex sentences. Phân biệt liên từ: Although + S+V vs Despite + N/V-ing; Because + S+V vs Because of + N; "; however," và "so that".',
+          pron: 'Stressing auxiliary & modal verbs: nhấn mạnh khi ở dạng phủ định (can\'t, mustn\'t), nhấn mạnh khẳng định (I DO want), cuối câu trả lời ngắn (Yes, I HAVE), hoặc đối lập.',
+          comm: 'Expressing anxiety & responding: "I\'m really nervous/anxious about...", "Take a deep breath, you\'ll do great!"'
+        }
+      ];
+
+      return `
+        <div class="max-w-4xl mx-auto">
+          <div class="mb-6">
+            <span class="px-3 py-1 rounded-full bg-sageLight text-sage text-xs font-semibold">Tài liệu tra cứu nhanh</span>
+            <h2 class="font-editorial text-2xl sm:text-3xl font-bold text-ink mt-2">Sổ tay ôn nhanh Tiếng Anh 12 (Units 1–5)</h2>
+            <p class="text-sm text-inkMuted mt-1">Tóm tắt cô đọng trọng tâm Ngữ pháp, Ngữ âm và Giao tiếp cho kỳ thi Học kỳ 1.</p>
+          </div>
+          <div class="space-y-4">
+            ${units.map(item => `
+              <div class="bg-white border border-borderWarm rounded-2xl p-5 sm:p-6 shadow-soft">
+                <h3 class="font-editorial text-lg font-bold text-sage mb-3">${item.u}</h3>
+                <div class="space-y-2.5 text-sm leading-relaxed">
+                  <p><strong class="text-ink">Ngữ pháp:</strong> <span class="text-inkMuted">${item.grammar}</span></p>
+                  <p><strong class="text-ink">Ngữ âm:</strong> <span class="text-inkMuted">${item.pron}</span></p>
+                  <p><strong class="text-ink">Giao tiếp:</strong> <span class="text-inkMuted">${item.comm}</span></p>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 11. TEACHER TOOLS: PRINT A4, EXPORT/IMPORT JSON, RESET PROGRESS
+    // =========================================================================
+    function openTeacherModal() {
+      const m = document.getElementById('teacher-modal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+    function closeTeacherModal() {
+      const m = document.getElementById('teacher-modal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+
+    function executePrint() {
+      const source = document.getElementById('print-source').value;
+      const withAnswers = document.getElementById('print-with-answers').checked;
+      let items = [];
+      let title = '';
+
+      if (source === 'mock') {
+        items = appState.mockQuestions.length === 40 ? appState.mockQuestions : buildMatrixMockExam();
+        title = 'ĐỀ ÔN TẬP HỌC KỲ 1 — TIẾNG ANH 12 (GLOBAL SUCCESS) — 40 CÂU';
+      } else {
+        const sec = SECTIONS.find(s => s.id === source);
+        items = getSectionQuestions(source);
+        title = `PHIẾU BÀI TẬP: PHẦN ${sec.order} — ${sec.name.toUpperCase()} (${items.length} CÂU)`;
+      }
+
+      const letters = ['A', 'B', 'C', 'D'];
+      let lastPassage = '';
+      const bodyHTML = items.map((q, idx) => {
+        let passageBlock = '';
+        if (q.passageText && q.passageText !== lastPassage) {
+          lastPassage = q.passageText;
+          passageBlock = `
+            <div class="mt-4 mb-3 p-3 border border-gray-400 rounded print-avoid-break">
+              <div class="font-bold mb-1">${q.passageTitle || 'Read the following passage:'}</div>
+              <div class="whitespace-pre-line text-justify leading-relaxed">${q.passageText}</div>
+            </div>
+          `;
+        }
+        return `
+          ${passageBlock}
+          <div class="mb-3 print-avoid-break">
+            <div class="font-semibold phonetic-text">Question ${idx + 1}: ${q.question}</div>
+            <div class="grid grid-cols-2 gap-x-6 gap-y-1 mt-1 pl-3">
+              ${q.options.map((o, i) => `<div class="phonetic-text"><strong>${letters[i]}.</strong> ${o}</div>`).join('')}
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      const answerKeyHTML = withAnswers ? `
+        <div class="print-page-break pt-4">
+          <h2 class="text-lg font-bold text-center mb-3">ĐÁP ÁN & GIẢI THÍCH CHI TIẾT</h2>
+          <div class="space-y-2 text-sm">
+            ${items.map((q, idx) => `
+              <div><strong>Câu ${idx + 1}: ${letters[q.answer]}</strong> — ${q.explanation}</div>
+            `).join('')}
+          </div>
+        </div>
+      ` : '';
+
+      document.getElementById('print-area').innerHTML = `
+        <div class="text-center border-b-2 border-black pb-3 mb-4">
+          <div class="font-bold text-base">${title}</div>
+          <div class="text-sm mt-1">Thời gian làm bài: 60 phút · Họ và tên: .................................................... Lớp: 12.......</div>
+        </div>
+        <div class="text-sm">${bodyHTML}</div>
+        ${answerKeyHTML}
+      `;
+
+      closeTeacherModal();
+      setTimeout(() => window.print(), 200);
+    }
+
+    function exportBankJSON() {
+      const dataStr = JSON.stringify(questionBank, null, 2);
+      const blob = new Blob([dataStr], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `ngan_hang_tieng_anh_12_hk1_${new Date().toISOString().slice(0, 10)}.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('Đã xuất file JSON ngân hàng câu hỏi!', 'success');
+    }
+
+    function importBankJSON(event) {
+      const file = event.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        try {
+          const parsed = JSON.parse(e.target.result);
+          let valid = true;
+          SECTIONS.forEach(s => {
+            if (!Array.isArray(parsed[s.id])) valid = false;
+          });
+          if (!valid) throw new Error('Invalid structure');
+          questionBank = parsed;
+          saveBank();
+          closeTeacherModal();
+          render();
+          showToast('Đã nhập thành công bộ ngân hàng câu hỏi!', 'success');
+        } catch (err) {
+          showToast('File JSON không đúng định dạng hệ thống.', 'error');
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    function requestResetProgress() {
+      closeTeacherModal();
+      openConfirmModal(
+        'Đặt lại tiến độ luyện tập?',
+        'Toàn bộ lịch sử câu đã làm và câu đánh dấu sẽ được xóa trắng. Ngân hàng câu hỏi vẫn được giữ nguyên.',
+        () => {
+          userProgress = { answers: {}, bookmarks: [] };
+          saveProgress();
+          render();
+          showToast('Đã đặt lại tiến độ luyện tập.', 'info');
+        }
+      );
+    }
+
+    // =========================================================================
+    // 12. KEYBOARD SHORTCUTS (A/B/C/D & LEFT/RIGHT ARROWS)
+    // =========================================================================
+    document.addEventListener('keydown', (e) => {
+      if (['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement.tagName)) return;
+      if (appState.view === 'practice') {
+        const filteredQs = getFilteredPracticeQuestions();
+        const q = filteredQs[appState.practiceIndex];
+        if (!q) return;
+        const key = e.key.toLowerCase();
+        if (key === 'a') selectPracticeOption(q.id, 0);
+        else if (key === 'b') selectPracticeOption(q.id, 1);
+        else if (key === 'c') selectPracticeOption(q.id, 2);
+        else if (key === 'd') selectPracticeOption(q.id, 3);
+        else if (e.key === 'ArrowRight') movePractice(1);
+        else if (e.key === 'ArrowLeft') movePractice(-1);
+      }
+    });
+
+    // Initial render
+    window.addEventListener('DOMContentLoaded', () => {
+      render();
+    });
+  </script>
+</body>
+</html>
